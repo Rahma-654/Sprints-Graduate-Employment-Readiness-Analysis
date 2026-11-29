@@ -1,0 +1,1201 @@
+learner_id,track_name,job_title,readiness_score,minimum_threshold,priority_weight,meets_threshold
+LRN-1001,Advanced Data Analysis,Data Engineer I,101.78,90,0.95,True
+LRN-1001,Advanced Data Analysis,Cybersecurity Data Analyst,101.78,90,0.92,True
+LRN-1001,Advanced Data Analysis,Fraud Detection Analyst,100.66,91,0.92,True
+LRN-1001,Advanced Data Analysis,Junior Data Analyst,107.76,85,0.9,True
+LRN-1001,Advanced Data Analysis,Data Science Consultant,102.92,89,0.9,True
+LRN-1001,Advanced Data Analysis,IoT Data Analyst,102.92,89,0.9,True
+LRN-1001,Advanced Data Analysis,Behavioral Data Scientist,100.66,91,0.89,True
+LRN-1001,Advanced Data Analysis,Financial Data Analyst,104.09,88,0.88,True
+LRN-1001,Advanced Data Analysis,AgriTech Data Scientist,106.51,86,0.85,True
+LRN-1001,Advanced Data Analysis,Product Analyst,104.09,88,0.85,True
+LRN-1001,Advanced Data Analysis,Clinical Data Analyst,109.05,84,0.82,True
+LRN-1001,Advanced Data Analysis,Healthcare Data Analyst,111.71,82,0.8,True
+LRN-1001,Advanced Data Analysis,EdTech Analytics Manager,109.05,84,0.8,True
+LRN-1001,Advanced Data Analysis,Energy Trading Analyst,110.36,83,0.78,True
+LRN-1001,Advanced Data Analysis,Pricing Analyst,113.09,81,0.76,True
+LRN-1001,Advanced Data Analysis,Analytics Engineer,114.5,80,0.75,True
+LRN-1001,Advanced Data Analysis,Game Data Analyst,111.71,82,0.75,True
+LRN-1001,Advanced Data Analysis,Junior Big Data Developer,113.09,81,0.74,True
+LRN-1001,Advanced Data Analysis,Junior Data Engineer,115.95,79,0.72,True
+LRN-1001,Advanced Data Analysis,BI Developer,117.44,78,0.7,True
+LRN-1001,Advanced Data Analysis,Inventory Planning Analyst,115.95,79,0.7,True
+LRN-1001,Advanced Data Analysis,Risk Analyst,114.5,80,0.7,True
+LRN-1001,Advanced Data Analysis,Data Governance Analyst,114.5,80,0.7,True
+LRN-1001,Advanced Data Analysis,Revenue Assurance Analyst,114.5,80,0.7,True
+LRN-1001,Advanced Data Analysis,Supply Chain Analyst,117.44,78,0.68,True
+LRN-1001,Advanced Data Analysis,Operations Data Analyst,122.13,75,0.65,True
+LRN-1001,Advanced Data Analysis,Sales Operations Analyst,118.96,77,0.65,True
+LRN-1001,Advanced Data Analysis,HR Analytics Specialist,120.53,76,0.6,True
+LRN-1001,Advanced Data Analysis,Sports Analytics Specialist,123.78,74,0.55,True
+LRN-1001,Advanced Data Analysis,Public Policy Data Analyst,122.13,75,0.55,True
+LRN-1001,Advanced Data Analysis,Market Research Analyst,129.01,71,0.5,True
+LRN-1001,Advanced Data Analysis,Customer Insights Analyst,127.22,72,0.5,True
+LRN-1001,Advanced Data Analysis,Geospatial Data Analyst,122.13,75,0.5,True
+LRN-1001,Advanced Data Analysis,Junior Python Developer (Data),130.86,70,0.45,True
+LRN-1001,Advanced Data Analysis,Real Estate Data Analyst,127.22,72,0.45,True
+LRN-1001,Advanced Data Analysis,Sustainability Data Analyst,125.48,73,0.45,True
+LRN-1001,Advanced Data Analysis,Marketing Data Analyst,130.86,70,0.4,True
+LRN-1001,Advanced Data Analysis,Social Media Analyst,130.86,70,0.4,True
+LRN-1001,Advanced Data Analysis,Quality Assurance Data Analyst,130.86,70,0.35,True
+LRN-1001,Advanced Data Analysis,Machine Learning Engineer,96.42,95,1.0,False
+LRN-1001,Advanced Data Analysis,Chief Data Officer Apprentice,96.42,95,1.0,False
+LRN-1001,Advanced Data Analysis,Algorithmic Trader,94.43,97,1.0,False
+LRN-1001,Advanced Data Analysis,Junior Quantitative Analyst,97.45,94,0.98,False
+LRN-1001,Advanced Data Analysis,Computer Vision Engineer,95.42,96,0.98,False
+LRN-1001,Advanced Data Analysis,Recommendation Systems Engineer,97.45,94,0.96,False
+LRN-1001,Advanced Data Analysis,Data Scientist I,99.57,92,0.95,False
+LRN-1001,Advanced Data Analysis,NLP Engineer,98.49,93,0.95,False
+LRN-1001,Advanced Data Analysis,Credit Risk Modeler,99.57,92,0.94,False
+LRN-1001,Advanced Data Analysis,Bioinformatics Analyst,99.57,92,0.9,False
+LRN-1001,Advanced Data Analysis,AI Research Assistant,96.42,95,0.85,False
+LRN-1002,Advanced Data Analysis,Operations Data Analyst,100.47,75,0.65,True
+LRN-1002,Advanced Data Analysis,Sports Analytics Specialist,101.82,74,0.55,True
+LRN-1002,Advanced Data Analysis,Public Policy Data Analyst,100.47,75,0.55,True
+LRN-1002,Advanced Data Analysis,Market Research Analyst,106.13,71,0.5,True
+LRN-1002,Advanced Data Analysis,Customer Insights Analyst,104.65,72,0.5,True
+LRN-1002,Advanced Data Analysis,Geospatial Data Analyst,100.47,75,0.5,True
+LRN-1002,Advanced Data Analysis,Junior Python Developer (Data),107.64,70,0.45,True
+LRN-1002,Advanced Data Analysis,Real Estate Data Analyst,104.65,72,0.45,True
+LRN-1002,Advanced Data Analysis,Sustainability Data Analyst,103.22,73,0.45,True
+LRN-1002,Advanced Data Analysis,Marketing Data Analyst,107.64,70,0.4,True
+LRN-1002,Advanced Data Analysis,Social Media Analyst,107.64,70,0.4,True
+LRN-1002,Advanced Data Analysis,Quality Assurance Data Analyst,107.64,70,0.35,True
+LRN-1002,Advanced Data Analysis,Machine Learning Engineer,79.32,95,1.0,False
+LRN-1002,Advanced Data Analysis,Chief Data Officer Apprentice,79.32,95,1.0,False
+LRN-1002,Advanced Data Analysis,Algorithmic Trader,77.68,97,1.0,False
+LRN-1002,Advanced Data Analysis,Junior Quantitative Analyst,80.16,94,0.98,False
+LRN-1002,Advanced Data Analysis,Computer Vision Engineer,78.49,96,0.98,False
+LRN-1002,Advanced Data Analysis,Recommendation Systems Engineer,80.16,94,0.96,False
+LRN-1002,Advanced Data Analysis,Data Engineer I,83.72,90,0.95,False
+LRN-1002,Advanced Data Analysis,Data Scientist I,81.9,92,0.95,False
+LRN-1002,Advanced Data Analysis,NLP Engineer,81.02,93,0.95,False
+LRN-1002,Advanced Data Analysis,Credit Risk Modeler,81.9,92,0.94,False
+LRN-1002,Advanced Data Analysis,Cybersecurity Data Analyst,83.72,90,0.92,False
+LRN-1002,Advanced Data Analysis,Fraud Detection Analyst,82.8,91,0.92,False
+LRN-1002,Advanced Data Analysis,Junior Data Analyst,88.65,85,0.9,False
+LRN-1002,Advanced Data Analysis,Data Science Consultant,84.66,89,0.9,False
+LRN-1002,Advanced Data Analysis,IoT Data Analyst,84.66,89,0.9,False
+LRN-1002,Advanced Data Analysis,Bioinformatics Analyst,81.9,92,0.9,False
+LRN-1002,Advanced Data Analysis,Behavioral Data Scientist,82.8,91,0.89,False
+LRN-1002,Advanced Data Analysis,Financial Data Analyst,85.62,88,0.88,False
+LRN-1002,Advanced Data Analysis,AgriTech Data Scientist,87.62,86,0.85,False
+LRN-1002,Advanced Data Analysis,Product Analyst,85.62,88,0.85,False
+LRN-1002,Advanced Data Analysis,AI Research Assistant,79.32,95,0.85,False
+LRN-1002,Advanced Data Analysis,Clinical Data Analyst,89.7,84,0.82,False
+LRN-1002,Advanced Data Analysis,Healthcare Data Analyst,91.89,82,0.8,False
+LRN-1002,Advanced Data Analysis,EdTech Analytics Manager,89.7,84,0.8,False
+LRN-1002,Advanced Data Analysis,Energy Trading Analyst,90.78,83,0.78,False
+LRN-1002,Advanced Data Analysis,Pricing Analyst,93.02,81,0.76,False
+LRN-1002,Advanced Data Analysis,Analytics Engineer,94.19,80,0.75,False
+LRN-1002,Advanced Data Analysis,Game Data Analyst,91.89,82,0.75,False
+LRN-1002,Advanced Data Analysis,Junior Big Data Developer,93.02,81,0.74,False
+LRN-1002,Advanced Data Analysis,Junior Data Engineer,95.38,79,0.72,False
+LRN-1002,Advanced Data Analysis,BI Developer,96.6,78,0.7,False
+LRN-1002,Advanced Data Analysis,Inventory Planning Analyst,95.38,79,0.7,False
+LRN-1002,Advanced Data Analysis,Risk Analyst,94.19,80,0.7,False
+LRN-1002,Advanced Data Analysis,Data Governance Analyst,94.19,80,0.7,False
+LRN-1002,Advanced Data Analysis,Revenue Assurance Analyst,94.19,80,0.7,False
+LRN-1002,Advanced Data Analysis,Supply Chain Analyst,96.6,78,0.68,False
+LRN-1002,Advanced Data Analysis,Sales Operations Analyst,97.86,77,0.65,False
+LRN-1002,Advanced Data Analysis,HR Analytics Specialist,99.14,76,0.6,False
+LRN-1003,AI & Machine Learning,Machine Learning Engineer,100.37,95,1.0,True
+LRN-1003,AI & Machine Learning,Chief Data Officer Apprentice,100.37,95,1.0,True
+LRN-1003,AI & Machine Learning,Junior Quantitative Analyst,101.44,94,0.98,True
+LRN-1003,AI & Machine Learning,Recommendation Systems Engineer,101.44,94,0.96,True
+LRN-1003,AI & Machine Learning,Data Engineer I,105.94,90,0.95,True
+LRN-1003,AI & Machine Learning,Data Scientist I,103.64,92,0.95,True
+LRN-1003,AI & Machine Learning,NLP Engineer,102.53,93,0.95,True
+LRN-1003,AI & Machine Learning,Credit Risk Modeler,103.64,92,0.94,True
+LRN-1003,AI & Machine Learning,Cybersecurity Data Analyst,105.94,90,0.92,True
+LRN-1003,AI & Machine Learning,Fraud Detection Analyst,104.78,91,0.92,True
+LRN-1003,AI & Machine Learning,Junior Data Analyst,112.18,85,0.9,True
+LRN-1003,AI & Machine Learning,Data Science Consultant,107.13,89,0.9,True
+LRN-1003,AI & Machine Learning,IoT Data Analyst,107.13,89,0.9,True
+LRN-1003,AI & Machine Learning,Bioinformatics Analyst,103.64,92,0.9,True
+LRN-1003,AI & Machine Learning,Behavioral Data Scientist,104.78,91,0.89,True
+LRN-1003,AI & Machine Learning,Financial Data Analyst,108.35,88,0.88,True
+LRN-1003,AI & Machine Learning,AgriTech Data Scientist,110.87,86,0.85,True
+LRN-1003,AI & Machine Learning,Product Analyst,108.35,88,0.85,True
+LRN-1003,AI & Machine Learning,AI Research Assistant,100.37,95,0.85,True
+LRN-1003,AI & Machine Learning,Clinical Data Analyst,113.51,84,0.82,True
+LRN-1003,AI & Machine Learning,Healthcare Data Analyst,116.28,82,0.8,True
+LRN-1003,AI & Machine Learning,EdTech Analytics Manager,113.51,84,0.8,True
+LRN-1003,AI & Machine Learning,Energy Trading Analyst,114.88,83,0.78,True
+LRN-1003,AI & Machine Learning,Pricing Analyst,117.72,81,0.76,True
+LRN-1003,AI & Machine Learning,Analytics Engineer,119.19,80,0.75,True
+LRN-1003,AI & Machine Learning,Game Data Analyst,116.28,82,0.75,True
+LRN-1003,AI & Machine Learning,Junior Big Data Developer,117.72,81,0.74,True
+LRN-1003,AI & Machine Learning,Junior Data Engineer,120.7,79,0.72,True
+LRN-1003,AI & Machine Learning,BI Developer,122.24,78,0.7,True
+LRN-1003,AI & Machine Learning,Inventory Planning Analyst,120.7,79,0.7,True
+LRN-1003,AI & Machine Learning,Risk Analyst,119.19,80,0.7,True
+LRN-1003,AI & Machine Learning,Data Governance Analyst,119.19,80,0.7,True
+LRN-1003,AI & Machine Learning,Revenue Assurance Analyst,119.19,80,0.7,True
+LRN-1003,AI & Machine Learning,Supply Chain Analyst,122.24,78,0.68,True
+LRN-1003,AI & Machine Learning,Operations Data Analyst,127.13,75,0.65,True
+LRN-1003,AI & Machine Learning,Sales Operations Analyst,123.83,77,0.65,True
+LRN-1003,AI & Machine Learning,HR Analytics Specialist,125.46,76,0.6,True
+LRN-1003,AI & Machine Learning,Sports Analytics Specialist,128.85,74,0.55,True
+LRN-1003,AI & Machine Learning,Public Policy Data Analyst,127.13,75,0.55,True
+LRN-1003,AI & Machine Learning,Market Research Analyst,134.3,71,0.5,True
+LRN-1003,AI & Machine Learning,Customer Insights Analyst,132.43,72,0.5,True
+LRN-1003,AI & Machine Learning,Geospatial Data Analyst,127.13,75,0.5,True
+LRN-1003,AI & Machine Learning,Junior Python Developer (Data),136.21,70,0.45,True
+LRN-1003,AI & Machine Learning,Real Estate Data Analyst,132.43,72,0.45,True
+LRN-1003,AI & Machine Learning,Sustainability Data Analyst,130.62,73,0.45,True
+LRN-1003,AI & Machine Learning,Marketing Data Analyst,136.21,70,0.4,True
+LRN-1003,AI & Machine Learning,Social Media Analyst,136.21,70,0.4,True
+LRN-1003,AI & Machine Learning,Quality Assurance Data Analyst,136.21,70,0.35,True
+LRN-1003,AI & Machine Learning,Algorithmic Trader,98.3,97,1.0,False
+LRN-1003,AI & Machine Learning,Computer Vision Engineer,99.32,96,0.98,False
+LRN-1004,Full Stack Web Development,Machine Learning Engineer,61.53,95,1.0,False
+LRN-1004,Full Stack Web Development,Chief Data Officer Apprentice,61.53,95,1.0,False
+LRN-1004,Full Stack Web Development,Algorithmic Trader,60.26,97,1.0,False
+LRN-1004,Full Stack Web Development,Junior Quantitative Analyst,62.18,94,0.98,False
+LRN-1004,Full Stack Web Development,Computer Vision Engineer,60.89,96,0.98,False
+LRN-1004,Full Stack Web Development,Recommendation Systems Engineer,62.18,94,0.96,False
+LRN-1004,Full Stack Web Development,Data Engineer I,64.94,90,0.95,False
+LRN-1004,Full Stack Web Development,Data Scientist I,63.53,92,0.95,False
+LRN-1004,Full Stack Web Development,NLP Engineer,62.85,93,0.95,False
+LRN-1004,Full Stack Web Development,Credit Risk Modeler,63.53,92,0.94,False
+LRN-1004,Full Stack Web Development,Cybersecurity Data Analyst,64.94,90,0.92,False
+LRN-1004,Full Stack Web Development,Fraud Detection Analyst,64.23,91,0.92,False
+LRN-1004,Full Stack Web Development,Junior Data Analyst,68.76,85,0.9,False
+LRN-1004,Full Stack Web Development,Data Science Consultant,65.67,89,0.9,False
+LRN-1004,Full Stack Web Development,IoT Data Analyst,65.67,89,0.9,False
+LRN-1004,Full Stack Web Development,Bioinformatics Analyst,63.53,92,0.9,False
+LRN-1004,Full Stack Web Development,Behavioral Data Scientist,64.23,91,0.89,False
+LRN-1004,Full Stack Web Development,Financial Data Analyst,66.42,88,0.88,False
+LRN-1004,Full Stack Web Development,AgriTech Data Scientist,67.97,86,0.85,False
+LRN-1004,Full Stack Web Development,Product Analyst,66.42,88,0.85,False
+LRN-1004,Full Stack Web Development,AI Research Assistant,61.53,95,0.85,False
+LRN-1004,Full Stack Web Development,Clinical Data Analyst,69.58,84,0.82,False
+LRN-1004,Full Stack Web Development,Healthcare Data Analyst,71.28,82,0.8,False
+LRN-1004,Full Stack Web Development,EdTech Analytics Manager,69.58,84,0.8,False
+LRN-1004,Full Stack Web Development,Energy Trading Analyst,70.42,83,0.78,False
+LRN-1004,Full Stack Web Development,Pricing Analyst,72.16,81,0.76,False
+LRN-1004,Full Stack Web Development,Analytics Engineer,73.06,80,0.75,False
+LRN-1004,Full Stack Web Development,Game Data Analyst,71.28,82,0.75,False
+LRN-1004,Full Stack Web Development,Junior Big Data Developer,72.16,81,0.74,False
+LRN-1004,Full Stack Web Development,Junior Data Engineer,73.99,79,0.72,False
+LRN-1004,Full Stack Web Development,BI Developer,74.94,78,0.7,False
+LRN-1004,Full Stack Web Development,Inventory Planning Analyst,73.99,79,0.7,False
+LRN-1004,Full Stack Web Development,Risk Analyst,73.06,80,0.7,False
+LRN-1004,Full Stack Web Development,Data Governance Analyst,73.06,80,0.7,False
+LRN-1004,Full Stack Web Development,Revenue Assurance Analyst,73.06,80,0.7,False
+LRN-1004,Full Stack Web Development,Supply Chain Analyst,74.94,78,0.68,False
+LRN-1004,Full Stack Web Development,Operations Data Analyst,77.93,75,0.65,False
+LRN-1004,Full Stack Web Development,Sales Operations Analyst,75.91,77,0.65,False
+LRN-1004,Full Stack Web Development,HR Analytics Specialist,76.91,76,0.6,False
+LRN-1004,Full Stack Web Development,Sports Analytics Specialist,78.99,74,0.55,False
+LRN-1004,Full Stack Web Development,Public Policy Data Analyst,77.93,75,0.55,False
+LRN-1004,Full Stack Web Development,Market Research Analyst,82.32,71,0.5,False
+LRN-1004,Full Stack Web Development,Customer Insights Analyst,81.18,72,0.5,False
+LRN-1004,Full Stack Web Development,Geospatial Data Analyst,77.93,75,0.5,False
+LRN-1004,Full Stack Web Development,Junior Python Developer (Data),83.5,70,0.45,False
+LRN-1004,Full Stack Web Development,Real Estate Data Analyst,81.18,72,0.45,False
+LRN-1004,Full Stack Web Development,Sustainability Data Analyst,80.07,73,0.45,False
+LRN-1004,Full Stack Web Development,Marketing Data Analyst,83.5,70,0.4,False
+LRN-1004,Full Stack Web Development,Social Media Analyst,83.5,70,0.4,False
+LRN-1004,Full Stack Web Development,Quality Assurance Data Analyst,83.5,70,0.35,False
+LRN-1005,Advanced Data Analysis,Clinical Data Analyst,100.18,84,0.82,True
+LRN-1005,Advanced Data Analysis,Healthcare Data Analyst,102.62,82,0.8,True
+LRN-1005,Advanced Data Analysis,EdTech Analytics Manager,100.18,84,0.8,True
+LRN-1005,Advanced Data Analysis,Energy Trading Analyst,101.39,83,0.78,True
+LRN-1005,Advanced Data Analysis,Pricing Analyst,103.89,81,0.76,True
+LRN-1005,Advanced Data Analysis,Analytics Engineer,105.19,80,0.75,True
+LRN-1005,Advanced Data Analysis,Game Data Analyst,102.62,82,0.75,True
+LRN-1005,Advanced Data Analysis,Junior Big Data Developer,103.89,81,0.74,True
+LRN-1005,Advanced Data Analysis,Junior Data Engineer,106.52,79,0.72,True
+LRN-1005,Advanced Data Analysis,BI Developer,107.88,78,0.7,True
+LRN-1005,Advanced Data Analysis,Inventory Planning Analyst,106.52,79,0.7,True
+LRN-1005,Advanced Data Analysis,Risk Analyst,105.19,80,0.7,True
+LRN-1005,Advanced Data Analysis,Data Governance Analyst,105.19,80,0.7,True
+LRN-1005,Advanced Data Analysis,Revenue Assurance Analyst,105.19,80,0.7,True
+LRN-1005,Advanced Data Analysis,Supply Chain Analyst,107.88,78,0.68,True
+LRN-1005,Advanced Data Analysis,Operations Data Analyst,112.2,75,0.65,True
+LRN-1005,Advanced Data Analysis,Sales Operations Analyst,109.29,77,0.65,True
+LRN-1005,Advanced Data Analysis,HR Analytics Specialist,110.72,76,0.6,True
+LRN-1005,Advanced Data Analysis,Sports Analytics Specialist,113.72,74,0.55,True
+LRN-1005,Advanced Data Analysis,Public Policy Data Analyst,112.2,75,0.55,True
+LRN-1005,Advanced Data Analysis,Market Research Analyst,118.52,71,0.5,True
+LRN-1005,Advanced Data Analysis,Customer Insights Analyst,116.88,72,0.5,True
+LRN-1005,Advanced Data Analysis,Geospatial Data Analyst,112.2,75,0.5,True
+LRN-1005,Advanced Data Analysis,Junior Python Developer (Data),120.21,70,0.45,True
+LRN-1005,Advanced Data Analysis,Real Estate Data Analyst,116.88,72,0.45,True
+LRN-1005,Advanced Data Analysis,Sustainability Data Analyst,115.27,73,0.45,True
+LRN-1005,Advanced Data Analysis,Marketing Data Analyst,120.21,70,0.4,True
+LRN-1005,Advanced Data Analysis,Social Media Analyst,120.21,70,0.4,True
+LRN-1005,Advanced Data Analysis,Quality Assurance Data Analyst,120.21,70,0.35,True
+LRN-1005,Advanced Data Analysis,Machine Learning Engineer,88.58,95,1.0,False
+LRN-1005,Advanced Data Analysis,Chief Data Officer Apprentice,88.58,95,1.0,False
+LRN-1005,Advanced Data Analysis,Algorithmic Trader,86.75,97,1.0,False
+LRN-1005,Advanced Data Analysis,Junior Quantitative Analyst,89.52,94,0.98,False
+LRN-1005,Advanced Data Analysis,Computer Vision Engineer,87.66,96,0.98,False
+LRN-1005,Advanced Data Analysis,Recommendation Systems Engineer,89.52,94,0.96,False
+LRN-1005,Advanced Data Analysis,Data Engineer I,93.5,90,0.95,False
+LRN-1005,Advanced Data Analysis,Data Scientist I,91.47,92,0.95,False
+LRN-1005,Advanced Data Analysis,NLP Engineer,90.48,93,0.95,False
+LRN-1005,Advanced Data Analysis,Credit Risk Modeler,91.47,92,0.94,False
+LRN-1005,Advanced Data Analysis,Cybersecurity Data Analyst,93.5,90,0.92,False
+LRN-1005,Advanced Data Analysis,Fraud Detection Analyst,92.47,91,0.92,False
+LRN-1005,Advanced Data Analysis,Junior Data Analyst,99.0,85,0.9,False
+LRN-1005,Advanced Data Analysis,Data Science Consultant,94.55,89,0.9,False
+LRN-1005,Advanced Data Analysis,IoT Data Analyst,94.55,89,0.9,False
+LRN-1005,Advanced Data Analysis,Bioinformatics Analyst,91.47,92,0.9,False
+LRN-1005,Advanced Data Analysis,Behavioral Data Scientist,92.47,91,0.89,False
+LRN-1005,Advanced Data Analysis,Financial Data Analyst,95.62,88,0.88,False
+LRN-1005,Advanced Data Analysis,AgriTech Data Scientist,97.85,86,0.85,False
+LRN-1005,Advanced Data Analysis,Product Analyst,95.62,88,0.85,False
+LRN-1005,Advanced Data Analysis,AI Research Assistant,88.58,95,0.85,False
+LRN-1006,Advanced Data Analysis,Junior Data Analyst,105.24,85,0.9,True
+LRN-1006,Advanced Data Analysis,Data Science Consultant,100.51,89,0.9,True
+LRN-1006,Advanced Data Analysis,IoT Data Analyst,100.51,89,0.9,True
+LRN-1006,Advanced Data Analysis,Financial Data Analyst,101.65,88,0.88,True
+LRN-1006,Advanced Data Analysis,AgriTech Data Scientist,104.01,86,0.85,True
+LRN-1006,Advanced Data Analysis,Product Analyst,101.65,88,0.85,True
+LRN-1006,Advanced Data Analysis,Clinical Data Analyst,106.49,84,0.82,True
+LRN-1006,Advanced Data Analysis,Healthcare Data Analyst,109.09,82,0.8,True
+LRN-1006,Advanced Data Analysis,EdTech Analytics Manager,106.49,84,0.8,True
+LRN-1006,Advanced Data Analysis,Energy Trading Analyst,107.77,83,0.78,True
+LRN-1006,Advanced Data Analysis,Pricing Analyst,110.43,81,0.76,True
+LRN-1006,Advanced Data Analysis,Analytics Engineer,111.81,80,0.75,True
+LRN-1006,Advanced Data Analysis,Game Data Analyst,109.09,82,0.75,True
+LRN-1006,Advanced Data Analysis,Junior Big Data Developer,110.43,81,0.74,True
+LRN-1006,Advanced Data Analysis,Junior Data Engineer,113.23,79,0.72,True
+LRN-1006,Advanced Data Analysis,BI Developer,114.68,78,0.7,True
+LRN-1006,Advanced Data Analysis,Inventory Planning Analyst,113.23,79,0.7,True
+LRN-1006,Advanced Data Analysis,Risk Analyst,111.81,80,0.7,True
+LRN-1006,Advanced Data Analysis,Data Governance Analyst,111.81,80,0.7,True
+LRN-1006,Advanced Data Analysis,Revenue Assurance Analyst,111.81,80,0.7,True
+LRN-1006,Advanced Data Analysis,Supply Chain Analyst,114.68,78,0.68,True
+LRN-1006,Advanced Data Analysis,Operations Data Analyst,119.27,75,0.65,True
+LRN-1006,Advanced Data Analysis,Sales Operations Analyst,116.17,77,0.65,True
+LRN-1006,Advanced Data Analysis,HR Analytics Specialist,117.7,76,0.6,True
+LRN-1006,Advanced Data Analysis,Sports Analytics Specialist,120.88,74,0.55,True
+LRN-1006,Advanced Data Analysis,Public Policy Data Analyst,119.27,75,0.55,True
+LRN-1006,Advanced Data Analysis,Market Research Analyst,125.99,71,0.5,True
+LRN-1006,Advanced Data Analysis,Customer Insights Analyst,124.24,72,0.5,True
+LRN-1006,Advanced Data Analysis,Geospatial Data Analyst,119.27,75,0.5,True
+LRN-1006,Advanced Data Analysis,Junior Python Developer (Data),127.79,70,0.45,True
+LRN-1006,Advanced Data Analysis,Real Estate Data Analyst,124.24,72,0.45,True
+LRN-1006,Advanced Data Analysis,Sustainability Data Analyst,122.53,73,0.45,True
+LRN-1006,Advanced Data Analysis,Marketing Data Analyst,127.79,70,0.4,True
+LRN-1006,Advanced Data Analysis,Social Media Analyst,127.79,70,0.4,True
+LRN-1006,Advanced Data Analysis,Quality Assurance Data Analyst,127.79,70,0.35,True
+LRN-1006,Advanced Data Analysis,Machine Learning Engineer,94.16,95,1.0,False
+LRN-1006,Advanced Data Analysis,Chief Data Officer Apprentice,94.16,95,1.0,False
+LRN-1006,Advanced Data Analysis,Algorithmic Trader,92.22,97,1.0,False
+LRN-1006,Advanced Data Analysis,Junior Quantitative Analyst,95.16,94,0.98,False
+LRN-1006,Advanced Data Analysis,Computer Vision Engineer,93.18,96,0.98,False
+LRN-1006,Advanced Data Analysis,Recommendation Systems Engineer,95.16,94,0.96,False
+LRN-1006,Advanced Data Analysis,Data Engineer I,99.39,90,0.95,False
+LRN-1006,Advanced Data Analysis,Data Scientist I,97.23,92,0.95,False
+LRN-1006,Advanced Data Analysis,NLP Engineer,96.18,93,0.95,False
+LRN-1006,Advanced Data Analysis,Credit Risk Modeler,97.23,92,0.94,False
+LRN-1006,Advanced Data Analysis,Cybersecurity Data Analyst,99.39,90,0.92,False
+LRN-1006,Advanced Data Analysis,Fraud Detection Analyst,98.3,91,0.92,False
+LRN-1006,Advanced Data Analysis,Bioinformatics Analyst,97.23,92,0.9,False
+LRN-1006,Advanced Data Analysis,Behavioral Data Scientist,98.3,91,0.89,False
+LRN-1006,Advanced Data Analysis,AI Research Assistant,94.16,95,0.85,False
+LRN-1007,Advanced Data Analysis,BI Developer,100.83,78,0.7,True
+LRN-1007,Advanced Data Analysis,Supply Chain Analyst,100.83,78,0.68,True
+LRN-1007,Advanced Data Analysis,Operations Data Analyst,104.87,75,0.65,True
+LRN-1007,Advanced Data Analysis,Sales Operations Analyst,102.14,77,0.65,True
+LRN-1007,Advanced Data Analysis,HR Analytics Specialist,103.49,76,0.6,True
+LRN-1007,Advanced Data Analysis,Sports Analytics Specialist,106.28,74,0.55,True
+LRN-1007,Advanced Data Analysis,Public Policy Data Analyst,104.87,75,0.55,True
+LRN-1007,Advanced Data Analysis,Market Research Analyst,110.77,71,0.5,True
+LRN-1007,Advanced Data Analysis,Customer Insights Analyst,109.24,72,0.5,True
+LRN-1007,Advanced Data Analysis,Geospatial Data Analyst,104.87,75,0.5,True
+LRN-1007,Advanced Data Analysis,Junior Python Developer (Data),112.36,70,0.45,True
+LRN-1007,Advanced Data Analysis,Real Estate Data Analyst,109.24,72,0.45,True
+LRN-1007,Advanced Data Analysis,Sustainability Data Analyst,107.74,73,0.45,True
+LRN-1007,Advanced Data Analysis,Marketing Data Analyst,112.36,70,0.4,True
+LRN-1007,Advanced Data Analysis,Social Media Analyst,112.36,70,0.4,True
+LRN-1007,Advanced Data Analysis,Quality Assurance Data Analyst,112.36,70,0.35,True
+LRN-1007,Advanced Data Analysis,Machine Learning Engineer,82.79,95,1.0,False
+LRN-1007,Advanced Data Analysis,Chief Data Officer Apprentice,82.79,95,1.0,False
+LRN-1007,Advanced Data Analysis,Algorithmic Trader,81.08,97,1.0,False
+LRN-1007,Advanced Data Analysis,Junior Quantitative Analyst,83.67,94,0.98,False
+LRN-1007,Advanced Data Analysis,Computer Vision Engineer,81.93,96,0.98,False
+LRN-1007,Advanced Data Analysis,Recommendation Systems Engineer,83.67,94,0.96,False
+LRN-1007,Advanced Data Analysis,Data Engineer I,87.39,90,0.95,False
+LRN-1007,Advanced Data Analysis,Data Scientist I,85.49,92,0.95,False
+LRN-1007,Advanced Data Analysis,NLP Engineer,84.57,93,0.95,False
+LRN-1007,Advanced Data Analysis,Credit Risk Modeler,85.49,92,0.94,False
+LRN-1007,Advanced Data Analysis,Cybersecurity Data Analyst,87.39,90,0.92,False
+LRN-1007,Advanced Data Analysis,Fraud Detection Analyst,86.43,91,0.92,False
+LRN-1007,Advanced Data Analysis,Junior Data Analyst,92.53,85,0.9,False
+LRN-1007,Advanced Data Analysis,Data Science Consultant,88.37,89,0.9,False
+LRN-1007,Advanced Data Analysis,IoT Data Analyst,88.37,89,0.9,False
+LRN-1007,Advanced Data Analysis,Bioinformatics Analyst,85.49,92,0.9,False
+LRN-1007,Advanced Data Analysis,Behavioral Data Scientist,86.43,91,0.89,False
+LRN-1007,Advanced Data Analysis,Financial Data Analyst,89.38,88,0.88,False
+LRN-1007,Advanced Data Analysis,AgriTech Data Scientist,91.45,86,0.85,False
+LRN-1007,Advanced Data Analysis,Product Analyst,89.38,88,0.85,False
+LRN-1007,Advanced Data Analysis,AI Research Assistant,82.79,95,0.85,False
+LRN-1007,Advanced Data Analysis,Clinical Data Analyst,93.63,84,0.82,False
+LRN-1007,Advanced Data Analysis,Healthcare Data Analyst,95.91,82,0.8,False
+LRN-1007,Advanced Data Analysis,EdTech Analytics Manager,93.63,84,0.8,False
+LRN-1007,Advanced Data Analysis,Energy Trading Analyst,94.76,83,0.78,False
+LRN-1007,Advanced Data Analysis,Pricing Analyst,97.1,81,0.76,False
+LRN-1007,Advanced Data Analysis,Analytics Engineer,98.31,80,0.75,False
+LRN-1007,Advanced Data Analysis,Game Data Analyst,95.91,82,0.75,False
+LRN-1007,Advanced Data Analysis,Junior Big Data Developer,97.1,81,0.74,False
+LRN-1007,Advanced Data Analysis,Junior Data Engineer,99.56,79,0.72,False
+LRN-1007,Advanced Data Analysis,Inventory Planning Analyst,99.56,79,0.7,False
+LRN-1007,Advanced Data Analysis,Risk Analyst,98.31,80,0.7,False
+LRN-1007,Advanced Data Analysis,Data Governance Analyst,98.31,80,0.7,False
+LRN-1007,Advanced Data Analysis,Revenue Assurance Analyst,98.31,80,0.7,False
+LRN-1008,Full Stack Web Development,Data Engineer I,100.94,90,0.95,True
+LRN-1008,Full Stack Web Development,Cybersecurity Data Analyst,100.94,90,0.92,True
+LRN-1008,Full Stack Web Development,Junior Data Analyst,106.88,85,0.9,True
+LRN-1008,Full Stack Web Development,Data Science Consultant,102.08,89,0.9,True
+LRN-1008,Full Stack Web Development,IoT Data Analyst,102.08,89,0.9,True
+LRN-1008,Full Stack Web Development,Financial Data Analyst,103.24,88,0.88,True
+LRN-1008,Full Stack Web Development,AgriTech Data Scientist,105.64,86,0.85,True
+LRN-1008,Full Stack Web Development,Product Analyst,103.24,88,0.85,True
+LRN-1008,Full Stack Web Development,Clinical Data Analyst,108.15,84,0.82,True
+LRN-1008,Full Stack Web Development,Healthcare Data Analyst,110.79,82,0.8,True
+LRN-1008,Full Stack Web Development,EdTech Analytics Manager,108.15,84,0.8,True
+LRN-1008,Full Stack Web Development,Energy Trading Analyst,109.46,83,0.78,True
+LRN-1008,Full Stack Web Development,Pricing Analyst,112.16,81,0.76,True
+LRN-1008,Full Stack Web Development,Analytics Engineer,113.56,80,0.75,True
+LRN-1008,Full Stack Web Development,Game Data Analyst,110.79,82,0.75,True
+LRN-1008,Full Stack Web Development,Junior Big Data Developer,112.16,81,0.74,True
+LRN-1008,Full Stack Web Development,Junior Data Engineer,115.0,79,0.72,True
+LRN-1008,Full Stack Web Development,BI Developer,116.47,78,0.7,True
+LRN-1008,Full Stack Web Development,Inventory Planning Analyst,115.0,79,0.7,True
+LRN-1008,Full Stack Web Development,Risk Analyst,113.56,80,0.7,True
+LRN-1008,Full Stack Web Development,Data Governance Analyst,113.56,80,0.7,True
+LRN-1008,Full Stack Web Development,Revenue Assurance Analyst,113.56,80,0.7,True
+LRN-1008,Full Stack Web Development,Supply Chain Analyst,116.47,78,0.68,True
+LRN-1008,Full Stack Web Development,Operations Data Analyst,121.13,75,0.65,True
+LRN-1008,Full Stack Web Development,Sales Operations Analyst,117.99,77,0.65,True
+LRN-1008,Full Stack Web Development,HR Analytics Specialist,119.54,76,0.6,True
+LRN-1008,Full Stack Web Development,Sports Analytics Specialist,122.77,74,0.55,True
+LRN-1008,Full Stack Web Development,Public Policy Data Analyst,121.13,75,0.55,True
+LRN-1008,Full Stack Web Development,Market Research Analyst,127.96,71,0.5,True
+LRN-1008,Full Stack Web Development,Customer Insights Analyst,126.18,72,0.5,True
+LRN-1008,Full Stack Web Development,Geospatial Data Analyst,121.13,75,0.5,True
+LRN-1008,Full Stack Web Development,Junior Python Developer (Data),129.79,70,0.45,True
+LRN-1008,Full Stack Web Development,Real Estate Data Analyst,126.18,72,0.45,True
+LRN-1008,Full Stack Web Development,Sustainability Data Analyst,124.45,73,0.45,True
+LRN-1008,Full Stack Web Development,Marketing Data Analyst,129.79,70,0.4,True
+LRN-1008,Full Stack Web Development,Social Media Analyst,129.79,70,0.4,True
+LRN-1008,Full Stack Web Development,Quality Assurance Data Analyst,129.79,70,0.35,True
+LRN-1008,Full Stack Web Development,Machine Learning Engineer,95.63,95,1.0,False
+LRN-1008,Full Stack Web Development,Chief Data Officer Apprentice,95.63,95,1.0,False
+LRN-1008,Full Stack Web Development,Algorithmic Trader,93.66,97,1.0,False
+LRN-1008,Full Stack Web Development,Junior Quantitative Analyst,96.65,94,0.98,False
+LRN-1008,Full Stack Web Development,Computer Vision Engineer,94.64,96,0.98,False
+LRN-1008,Full Stack Web Development,Recommendation Systems Engineer,96.65,94,0.96,False
+LRN-1008,Full Stack Web Development,Data Scientist I,98.75,92,0.95,False
+LRN-1008,Full Stack Web Development,NLP Engineer,97.69,93,0.95,False
+LRN-1008,Full Stack Web Development,Credit Risk Modeler,98.75,92,0.94,False
+LRN-1008,Full Stack Web Development,Fraud Detection Analyst,99.84,91,0.92,False
+LRN-1008,Full Stack Web Development,Bioinformatics Analyst,98.75,92,0.9,False
+LRN-1008,Full Stack Web Development,Behavioral Data Scientist,99.84,91,0.89,False
+LRN-1008,Full Stack Web Development,AI Research Assistant,95.63,95,0.85,False
+LRN-1009,AI & Machine Learning,Machine Learning Engineer,103.21,95,1.0,True
+LRN-1009,AI & Machine Learning,Chief Data Officer Apprentice,103.21,95,1.0,True
+LRN-1009,AI & Machine Learning,Algorithmic Trader,101.08,97,1.0,True
+LRN-1009,AI & Machine Learning,Junior Quantitative Analyst,104.31,94,0.98,True
+LRN-1009,AI & Machine Learning,Computer Vision Engineer,102.14,96,0.98,True
+LRN-1009,AI & Machine Learning,Recommendation Systems Engineer,104.31,94,0.96,True
+LRN-1009,AI & Machine Learning,Data Engineer I,108.94,90,0.95,True
+LRN-1009,AI & Machine Learning,Data Scientist I,106.58,92,0.95,True
+LRN-1009,AI & Machine Learning,NLP Engineer,105.43,93,0.95,True
+LRN-1009,AI & Machine Learning,Credit Risk Modeler,106.58,92,0.94,True
+LRN-1009,AI & Machine Learning,Cybersecurity Data Analyst,108.94,90,0.92,True
+LRN-1009,AI & Machine Learning,Fraud Detection Analyst,107.75,91,0.92,True
+LRN-1009,AI & Machine Learning,Junior Data Analyst,115.35,85,0.9,True
+LRN-1009,AI & Machine Learning,Data Science Consultant,110.17,89,0.9,True
+LRN-1009,AI & Machine Learning,IoT Data Analyst,110.17,89,0.9,True
+LRN-1009,AI & Machine Learning,Bioinformatics Analyst,106.58,92,0.9,True
+LRN-1009,AI & Machine Learning,Behavioral Data Scientist,107.75,91,0.89,True
+LRN-1009,AI & Machine Learning,Financial Data Analyst,111.42,88,0.88,True
+LRN-1009,AI & Machine Learning,AgriTech Data Scientist,114.01,86,0.85,True
+LRN-1009,AI & Machine Learning,Product Analyst,111.42,88,0.85,True
+LRN-1009,AI & Machine Learning,AI Research Assistant,103.21,95,0.85,True
+LRN-1009,AI & Machine Learning,Clinical Data Analyst,116.73,84,0.82,True
+LRN-1009,AI & Machine Learning,Healthcare Data Analyst,119.57,82,0.8,True
+LRN-1009,AI & Machine Learning,EdTech Analytics Manager,116.73,84,0.8,True
+LRN-1009,AI & Machine Learning,Energy Trading Analyst,118.13,83,0.78,True
+LRN-1009,AI & Machine Learning,Pricing Analyst,121.05,81,0.76,True
+LRN-1009,AI & Machine Learning,Analytics Engineer,122.56,80,0.75,True
+LRN-1009,AI & Machine Learning,Game Data Analyst,119.57,82,0.75,True
+LRN-1009,AI & Machine Learning,Junior Big Data Developer,121.05,81,0.74,True
+LRN-1009,AI & Machine Learning,Junior Data Engineer,124.11,79,0.72,True
+LRN-1009,AI & Machine Learning,BI Developer,125.71,78,0.7,True
+LRN-1009,AI & Machine Learning,Inventory Planning Analyst,124.11,79,0.7,True
+LRN-1009,AI & Machine Learning,Risk Analyst,122.56,80,0.7,True
+LRN-1009,AI & Machine Learning,Data Governance Analyst,122.56,80,0.7,True
+LRN-1009,AI & Machine Learning,Revenue Assurance Analyst,122.56,80,0.7,True
+LRN-1009,AI & Machine Learning,Supply Chain Analyst,125.71,78,0.68,True
+LRN-1009,AI & Machine Learning,Operations Data Analyst,130.73,75,0.65,True
+LRN-1009,AI & Machine Learning,Sales Operations Analyst,127.34,77,0.65,True
+LRN-1009,AI & Machine Learning,HR Analytics Specialist,129.01,76,0.6,True
+LRN-1009,AI & Machine Learning,Sports Analytics Specialist,132.5,74,0.55,True
+LRN-1009,AI & Machine Learning,Public Policy Data Analyst,130.73,75,0.55,True
+LRN-1009,AI & Machine Learning,Market Research Analyst,138.1,71,0.5,True
+LRN-1009,AI & Machine Learning,Customer Insights Analyst,136.18,72,0.5,True
+LRN-1009,AI & Machine Learning,Geospatial Data Analyst,130.73,75,0.5,True
+LRN-1009,AI & Machine Learning,Junior Python Developer (Data),140.07,70,0.45,True
+LRN-1009,AI & Machine Learning,Real Estate Data Analyst,136.18,72,0.45,True
+LRN-1009,AI & Machine Learning,Sustainability Data Analyst,134.32,73,0.45,True
+LRN-1009,AI & Machine Learning,Marketing Data Analyst,140.07,70,0.4,True
+LRN-1009,AI & Machine Learning,Social Media Analyst,140.07,70,0.4,True
+LRN-1009,AI & Machine Learning,Quality Assurance Data Analyst,140.07,70,0.35,True
+LRN-1010,Advanced Data Analysis,BI Developer,100.64,78,0.7,True
+LRN-1010,Advanced Data Analysis,Supply Chain Analyst,100.64,78,0.68,True
+LRN-1010,Advanced Data Analysis,Operations Data Analyst,104.67,75,0.65,True
+LRN-1010,Advanced Data Analysis,Sales Operations Analyst,101.95,77,0.65,True
+LRN-1010,Advanced Data Analysis,HR Analytics Specialist,103.29,76,0.6,True
+LRN-1010,Advanced Data Analysis,Sports Analytics Specialist,106.08,74,0.55,True
+LRN-1010,Advanced Data Analysis,Public Policy Data Analyst,104.67,75,0.55,True
+LRN-1010,Advanced Data Analysis,Market Research Analyst,110.56,71,0.5,True
+LRN-1010,Advanced Data Analysis,Customer Insights Analyst,109.03,72,0.5,True
+LRN-1010,Advanced Data Analysis,Geospatial Data Analyst,104.67,75,0.5,True
+LRN-1010,Advanced Data Analysis,Junior Python Developer (Data),112.14,70,0.45,True
+LRN-1010,Advanced Data Analysis,Real Estate Data Analyst,109.03,72,0.45,True
+LRN-1010,Advanced Data Analysis,Sustainability Data Analyst,107.53,73,0.45,True
+LRN-1010,Advanced Data Analysis,Marketing Data Analyst,112.14,70,0.4,True
+LRN-1010,Advanced Data Analysis,Social Media Analyst,112.14,70,0.4,True
+LRN-1010,Advanced Data Analysis,Quality Assurance Data Analyst,112.14,70,0.35,True
+LRN-1010,Advanced Data Analysis,Machine Learning Engineer,82.63,95,1.0,False
+LRN-1010,Advanced Data Analysis,Chief Data Officer Apprentice,82.63,95,1.0,False
+LRN-1010,Advanced Data Analysis,Algorithmic Trader,80.93,97,1.0,False
+LRN-1010,Advanced Data Analysis,Junior Quantitative Analyst,83.51,94,0.98,False
+LRN-1010,Advanced Data Analysis,Computer Vision Engineer,81.77,96,0.98,False
+LRN-1010,Advanced Data Analysis,Recommendation Systems Engineer,83.51,94,0.96,False
+LRN-1010,Advanced Data Analysis,Data Engineer I,87.22,90,0.95,False
+LRN-1010,Advanced Data Analysis,Data Scientist I,85.33,92,0.95,False
+LRN-1010,Advanced Data Analysis,NLP Engineer,84.41,93,0.95,False
+LRN-1010,Advanced Data Analysis,Credit Risk Modeler,85.33,92,0.94,False
+LRN-1010,Advanced Data Analysis,Cybersecurity Data Analyst,87.22,90,0.92,False
+LRN-1010,Advanced Data Analysis,Fraud Detection Analyst,86.26,91,0.92,False
+LRN-1010,Advanced Data Analysis,Junior Data Analyst,92.35,85,0.9,False
+LRN-1010,Advanced Data Analysis,Data Science Consultant,88.2,89,0.9,False
+LRN-1010,Advanced Data Analysis,IoT Data Analyst,88.2,89,0.9,False
+LRN-1010,Advanced Data Analysis,Bioinformatics Analyst,85.33,92,0.9,False
+LRN-1010,Advanced Data Analysis,Behavioral Data Scientist,86.26,91,0.89,False
+LRN-1010,Advanced Data Analysis,Financial Data Analyst,89.2,88,0.88,False
+LRN-1010,Advanced Data Analysis,AgriTech Data Scientist,91.28,86,0.85,False
+LRN-1010,Advanced Data Analysis,Product Analyst,89.2,88,0.85,False
+LRN-1010,Advanced Data Analysis,AI Research Assistant,82.63,95,0.85,False
+LRN-1010,Advanced Data Analysis,Clinical Data Analyst,93.45,84,0.82,False
+LRN-1010,Advanced Data Analysis,Healthcare Data Analyst,95.73,82,0.8,False
+LRN-1010,Advanced Data Analysis,EdTech Analytics Manager,93.45,84,0.8,False
+LRN-1010,Advanced Data Analysis,Energy Trading Analyst,94.58,83,0.78,False
+LRN-1010,Advanced Data Analysis,Pricing Analyst,96.91,81,0.76,False
+LRN-1010,Advanced Data Analysis,Analytics Engineer,98.12,80,0.75,False
+LRN-1010,Advanced Data Analysis,Game Data Analyst,95.73,82,0.75,False
+LRN-1010,Advanced Data Analysis,Junior Big Data Developer,96.91,81,0.74,False
+LRN-1010,Advanced Data Analysis,Junior Data Engineer,99.37,79,0.72,False
+LRN-1010,Advanced Data Analysis,Inventory Planning Analyst,99.37,79,0.7,False
+LRN-1010,Advanced Data Analysis,Risk Analyst,98.12,80,0.7,False
+LRN-1010,Advanced Data Analysis,Data Governance Analyst,98.12,80,0.7,False
+LRN-1010,Advanced Data Analysis,Revenue Assurance Analyst,98.12,80,0.7,False
+LRN-1011,Advanced Data Analysis,Junior Data Analyst,101.59,85,0.9,True
+LRN-1011,Advanced Data Analysis,AgriTech Data Scientist,100.41,86,0.85,True
+LRN-1011,Advanced Data Analysis,Clinical Data Analyst,102.8,84,0.82,True
+LRN-1011,Advanced Data Analysis,Healthcare Data Analyst,105.3,82,0.8,True
+LRN-1011,Advanced Data Analysis,EdTech Analytics Manager,102.8,84,0.8,True
+LRN-1011,Advanced Data Analysis,Energy Trading Analyst,104.04,83,0.78,True
+LRN-1011,Advanced Data Analysis,Pricing Analyst,106.6,81,0.76,True
+LRN-1011,Advanced Data Analysis,Analytics Engineer,107.94,80,0.75,True
+LRN-1011,Advanced Data Analysis,Game Data Analyst,105.3,82,0.75,True
+LRN-1011,Advanced Data Analysis,Junior Big Data Developer,106.6,81,0.74,True
+LRN-1011,Advanced Data Analysis,Junior Data Engineer,109.3,79,0.72,True
+LRN-1011,Advanced Data Analysis,BI Developer,110.71,78,0.7,True
+LRN-1011,Advanced Data Analysis,Inventory Planning Analyst,109.3,79,0.7,True
+LRN-1011,Advanced Data Analysis,Risk Analyst,107.94,80,0.7,True
+LRN-1011,Advanced Data Analysis,Data Governance Analyst,107.94,80,0.7,True
+LRN-1011,Advanced Data Analysis,Revenue Assurance Analyst,107.94,80,0.7,True
+LRN-1011,Advanced Data Analysis,Supply Chain Analyst,110.71,78,0.68,True
+LRN-1011,Advanced Data Analysis,Operations Data Analyst,115.13,75,0.65,True
+LRN-1011,Advanced Data Analysis,Sales Operations Analyst,112.14,77,0.65,True
+LRN-1011,Advanced Data Analysis,HR Analytics Specialist,113.62,76,0.6,True
+LRN-1011,Advanced Data Analysis,Sports Analytics Specialist,116.69,74,0.55,True
+LRN-1011,Advanced Data Analysis,Public Policy Data Analyst,115.13,75,0.55,True
+LRN-1011,Advanced Data Analysis,Market Research Analyst,121.62,71,0.5,True
+LRN-1011,Advanced Data Analysis,Customer Insights Analyst,119.93,72,0.5,True
+LRN-1011,Advanced Data Analysis,Geospatial Data Analyst,115.13,75,0.5,True
+LRN-1011,Advanced Data Analysis,Junior Python Developer (Data),123.36,70,0.45,True
+LRN-1011,Advanced Data Analysis,Real Estate Data Analyst,119.93,72,0.45,True
+LRN-1011,Advanced Data Analysis,Sustainability Data Analyst,118.29,73,0.45,True
+LRN-1011,Advanced Data Analysis,Marketing Data Analyst,123.36,70,0.4,True
+LRN-1011,Advanced Data Analysis,Social Media Analyst,123.36,70,0.4,True
+LRN-1011,Advanced Data Analysis,Quality Assurance Data Analyst,123.36,70,0.35,True
+LRN-1011,Advanced Data Analysis,Machine Learning Engineer,90.89,95,1.0,False
+LRN-1011,Advanced Data Analysis,Chief Data Officer Apprentice,90.89,95,1.0,False
+LRN-1011,Advanced Data Analysis,Algorithmic Trader,89.02,97,1.0,False
+LRN-1011,Advanced Data Analysis,Junior Quantitative Analyst,91.86,94,0.98,False
+LRN-1011,Advanced Data Analysis,Computer Vision Engineer,89.95,96,0.98,False
+LRN-1011,Advanced Data Analysis,Recommendation Systems Engineer,91.86,94,0.96,False
+LRN-1011,Advanced Data Analysis,Data Engineer I,95.94,90,0.95,False
+LRN-1011,Advanced Data Analysis,Data Scientist I,93.86,92,0.95,False
+LRN-1011,Advanced Data Analysis,NLP Engineer,92.85,93,0.95,False
+LRN-1011,Advanced Data Analysis,Credit Risk Modeler,93.86,92,0.94,False
+LRN-1011,Advanced Data Analysis,Cybersecurity Data Analyst,95.94,90,0.92,False
+LRN-1011,Advanced Data Analysis,Fraud Detection Analyst,94.89,91,0.92,False
+LRN-1011,Advanced Data Analysis,Data Science Consultant,97.02,89,0.9,False
+LRN-1011,Advanced Data Analysis,IoT Data Analyst,97.02,89,0.9,False
+LRN-1011,Advanced Data Analysis,Bioinformatics Analyst,93.86,92,0.9,False
+LRN-1011,Advanced Data Analysis,Behavioral Data Scientist,94.89,91,0.89,False
+LRN-1011,Advanced Data Analysis,Financial Data Analyst,98.12,88,0.88,False
+LRN-1011,Advanced Data Analysis,Product Analyst,98.12,88,0.85,False
+LRN-1011,Advanced Data Analysis,AI Research Assistant,90.89,95,0.85,False
+LRN-1012,AI & Machine Learning,Junior Data Analyst,105.24,85,0.9,True
+LRN-1012,AI & Machine Learning,Data Science Consultant,100.51,89,0.9,True
+LRN-1012,AI & Machine Learning,IoT Data Analyst,100.51,89,0.9,True
+LRN-1012,AI & Machine Learning,Financial Data Analyst,101.65,88,0.88,True
+LRN-1012,AI & Machine Learning,AgriTech Data Scientist,104.01,86,0.85,True
+LRN-1012,AI & Machine Learning,Product Analyst,101.65,88,0.85,True
+LRN-1012,AI & Machine Learning,Clinical Data Analyst,106.49,84,0.82,True
+LRN-1012,AI & Machine Learning,Healthcare Data Analyst,109.09,82,0.8,True
+LRN-1012,AI & Machine Learning,EdTech Analytics Manager,106.49,84,0.8,True
+LRN-1012,AI & Machine Learning,Energy Trading Analyst,107.77,83,0.78,True
+LRN-1012,AI & Machine Learning,Pricing Analyst,110.43,81,0.76,True
+LRN-1012,AI & Machine Learning,Analytics Engineer,111.81,80,0.75,True
+LRN-1012,AI & Machine Learning,Game Data Analyst,109.09,82,0.75,True
+LRN-1012,AI & Machine Learning,Junior Big Data Developer,110.43,81,0.74,True
+LRN-1012,AI & Machine Learning,Junior Data Engineer,113.23,79,0.72,True
+LRN-1012,AI & Machine Learning,BI Developer,114.68,78,0.7,True
+LRN-1012,AI & Machine Learning,Inventory Planning Analyst,113.23,79,0.7,True
+LRN-1012,AI & Machine Learning,Risk Analyst,111.81,80,0.7,True
+LRN-1012,AI & Machine Learning,Data Governance Analyst,111.81,80,0.7,True
+LRN-1012,AI & Machine Learning,Revenue Assurance Analyst,111.81,80,0.7,True
+LRN-1012,AI & Machine Learning,Supply Chain Analyst,114.68,78,0.68,True
+LRN-1012,AI & Machine Learning,Operations Data Analyst,119.27,75,0.65,True
+LRN-1012,AI & Machine Learning,Sales Operations Analyst,116.17,77,0.65,True
+LRN-1012,AI & Machine Learning,HR Analytics Specialist,117.7,76,0.6,True
+LRN-1012,AI & Machine Learning,Sports Analytics Specialist,120.88,74,0.55,True
+LRN-1012,AI & Machine Learning,Public Policy Data Analyst,119.27,75,0.55,True
+LRN-1012,AI & Machine Learning,Market Research Analyst,125.99,71,0.5,True
+LRN-1012,AI & Machine Learning,Customer Insights Analyst,124.24,72,0.5,True
+LRN-1012,AI & Machine Learning,Geospatial Data Analyst,119.27,75,0.5,True
+LRN-1012,AI & Machine Learning,Junior Python Developer (Data),127.79,70,0.45,True
+LRN-1012,AI & Machine Learning,Real Estate Data Analyst,124.24,72,0.45,True
+LRN-1012,AI & Machine Learning,Sustainability Data Analyst,122.53,73,0.45,True
+LRN-1012,AI & Machine Learning,Marketing Data Analyst,127.79,70,0.4,True
+LRN-1012,AI & Machine Learning,Social Media Analyst,127.79,70,0.4,True
+LRN-1012,AI & Machine Learning,Quality Assurance Data Analyst,127.79,70,0.35,True
+LRN-1012,AI & Machine Learning,Machine Learning Engineer,94.16,95,1.0,False
+LRN-1012,AI & Machine Learning,Chief Data Officer Apprentice,94.16,95,1.0,False
+LRN-1012,AI & Machine Learning,Algorithmic Trader,92.22,97,1.0,False
+LRN-1012,AI & Machine Learning,Junior Quantitative Analyst,95.16,94,0.98,False
+LRN-1012,AI & Machine Learning,Computer Vision Engineer,93.18,96,0.98,False
+LRN-1012,AI & Machine Learning,Recommendation Systems Engineer,95.16,94,0.96,False
+LRN-1012,AI & Machine Learning,Data Engineer I,99.39,90,0.95,False
+LRN-1012,AI & Machine Learning,Data Scientist I,97.23,92,0.95,False
+LRN-1012,AI & Machine Learning,NLP Engineer,96.18,93,0.95,False
+LRN-1012,AI & Machine Learning,Credit Risk Modeler,97.23,92,0.94,False
+LRN-1012,AI & Machine Learning,Cybersecurity Data Analyst,99.39,90,0.92,False
+LRN-1012,AI & Machine Learning,Fraud Detection Analyst,98.3,91,0.92,False
+LRN-1012,AI & Machine Learning,Bioinformatics Analyst,97.23,92,0.9,False
+LRN-1012,AI & Machine Learning,Behavioral Data Scientist,98.3,91,0.89,False
+LRN-1012,AI & Machine Learning,AI Research Assistant,94.16,95,0.85,False
+LRN-1013,Advanced Data Analysis,Market Research Analyst,101.83,71,0.5,True
+LRN-1013,Advanced Data Analysis,Customer Insights Analyst,100.42,72,0.5,True
+LRN-1013,Advanced Data Analysis,Junior Python Developer (Data),103.29,70,0.45,True
+LRN-1013,Advanced Data Analysis,Real Estate Data Analyst,100.42,72,0.45,True
+LRN-1013,Advanced Data Analysis,Marketing Data Analyst,103.29,70,0.4,True
+LRN-1013,Advanced Data Analysis,Social Media Analyst,103.29,70,0.4,True
+LRN-1013,Advanced Data Analysis,Quality Assurance Data Analyst,103.29,70,0.35,True
+LRN-1013,Advanced Data Analysis,Machine Learning Engineer,76.11,95,1.0,False
+LRN-1013,Advanced Data Analysis,Chief Data Officer Apprentice,76.11,95,1.0,False
+LRN-1013,Advanced Data Analysis,Algorithmic Trader,74.54,97,1.0,False
+LRN-1013,Advanced Data Analysis,Junior Quantitative Analyst,76.91,94,0.98,False
+LRN-1013,Advanced Data Analysis,Computer Vision Engineer,75.31,96,0.98,False
+LRN-1013,Advanced Data Analysis,Recommendation Systems Engineer,76.91,94,0.96,False
+LRN-1013,Advanced Data Analysis,Data Engineer I,80.33,90,0.95,False
+LRN-1013,Advanced Data Analysis,Data Scientist I,78.59,92,0.95,False
+LRN-1013,Advanced Data Analysis,NLP Engineer,77.74,93,0.95,False
+LRN-1013,Advanced Data Analysis,Credit Risk Modeler,78.59,92,0.94,False
+LRN-1013,Advanced Data Analysis,Cybersecurity Data Analyst,80.33,90,0.92,False
+LRN-1013,Advanced Data Analysis,Fraud Detection Analyst,79.45,91,0.92,False
+LRN-1013,Advanced Data Analysis,Junior Data Analyst,85.06,85,0.9,False
+LRN-1013,Advanced Data Analysis,Data Science Consultant,81.24,89,0.9,False
+LRN-1013,Advanced Data Analysis,IoT Data Analyst,81.24,89,0.9,False
+LRN-1013,Advanced Data Analysis,Bioinformatics Analyst,78.59,92,0.9,False
+LRN-1013,Advanced Data Analysis,Behavioral Data Scientist,79.45,91,0.89,False
+LRN-1013,Advanced Data Analysis,Financial Data Analyst,82.16,88,0.88,False
+LRN-1013,Advanced Data Analysis,AgriTech Data Scientist,84.07,86,0.85,False
+LRN-1013,Advanced Data Analysis,Product Analyst,82.16,88,0.85,False
+LRN-1013,Advanced Data Analysis,AI Research Assistant,76.11,95,0.85,False
+LRN-1013,Advanced Data Analysis,Clinical Data Analyst,86.07,84,0.82,False
+LRN-1013,Advanced Data Analysis,Healthcare Data Analyst,88.17,82,0.8,False
+LRN-1013,Advanced Data Analysis,EdTech Analytics Manager,86.07,84,0.8,False
+LRN-1013,Advanced Data Analysis,Energy Trading Analyst,87.11,83,0.78,False
+LRN-1013,Advanced Data Analysis,Pricing Analyst,89.26,81,0.76,False
+LRN-1013,Advanced Data Analysis,Analytics Engineer,90.38,80,0.75,False
+LRN-1013,Advanced Data Analysis,Game Data Analyst,88.17,82,0.75,False
+LRN-1013,Advanced Data Analysis,Junior Big Data Developer,89.26,81,0.74,False
+LRN-1013,Advanced Data Analysis,Junior Data Engineer,91.52,79,0.72,False
+LRN-1013,Advanced Data Analysis,BI Developer,92.69,78,0.7,False
+LRN-1013,Advanced Data Analysis,Inventory Planning Analyst,91.52,79,0.7,False
+LRN-1013,Advanced Data Analysis,Risk Analyst,90.38,80,0.7,False
+LRN-1013,Advanced Data Analysis,Data Governance Analyst,90.38,80,0.7,False
+LRN-1013,Advanced Data Analysis,Revenue Assurance Analyst,90.38,80,0.7,False
+LRN-1013,Advanced Data Analysis,Supply Chain Analyst,92.69,78,0.68,False
+LRN-1013,Advanced Data Analysis,Operations Data Analyst,96.4,75,0.65,False
+LRN-1013,Advanced Data Analysis,Sales Operations Analyst,93.9,77,0.65,False
+LRN-1013,Advanced Data Analysis,HR Analytics Specialist,95.13,76,0.6,False
+LRN-1013,Advanced Data Analysis,Sports Analytics Specialist,97.7,74,0.55,False
+LRN-1013,Advanced Data Analysis,Public Policy Data Analyst,96.4,75,0.55,False
+LRN-1013,Advanced Data Analysis,Geospatial Data Analyst,96.4,75,0.5,False
+LRN-1013,Advanced Data Analysis,Sustainability Data Analyst,99.04,73,0.45,False
+LRN-1014,Full Stack Web Development,Junior Data Analyst,100.94,85,0.9,True
+LRN-1014,Full Stack Web Development,Clinical Data Analyst,102.14,84,0.82,True
+LRN-1014,Full Stack Web Development,Healthcare Data Analyst,104.63,82,0.8,True
+LRN-1014,Full Stack Web Development,EdTech Analytics Manager,102.14,84,0.8,True
+LRN-1014,Full Stack Web Development,Energy Trading Analyst,103.37,83,0.78,True
+LRN-1014,Full Stack Web Development,Pricing Analyst,105.93,81,0.76,True
+LRN-1014,Full Stack Web Development,Analytics Engineer,107.25,80,0.75,True
+LRN-1014,Full Stack Web Development,Game Data Analyst,104.63,82,0.75,True
+LRN-1014,Full Stack Web Development,Junior Big Data Developer,105.93,81,0.74,True
+LRN-1014,Full Stack Web Development,Junior Data Engineer,108.61,79,0.72,True
+LRN-1014,Full Stack Web Development,BI Developer,110.0,78,0.7,True
+LRN-1014,Full Stack Web Development,Inventory Planning Analyst,108.61,79,0.7,True
+LRN-1014,Full Stack Web Development,Risk Analyst,107.25,80,0.7,True
+LRN-1014,Full Stack Web Development,Data Governance Analyst,107.25,80,0.7,True
+LRN-1014,Full Stack Web Development,Revenue Assurance Analyst,107.25,80,0.7,True
+LRN-1014,Full Stack Web Development,Supply Chain Analyst,110.0,78,0.68,True
+LRN-1014,Full Stack Web Development,Operations Data Analyst,114.4,75,0.65,True
+LRN-1014,Full Stack Web Development,Sales Operations Analyst,111.43,77,0.65,True
+LRN-1014,Full Stack Web Development,HR Analytics Specialist,112.89,76,0.6,True
+LRN-1014,Full Stack Web Development,Sports Analytics Specialist,115.95,74,0.55,True
+LRN-1014,Full Stack Web Development,Public Policy Data Analyst,114.4,75,0.55,True
+LRN-1014,Full Stack Web Development,Market Research Analyst,120.85,71,0.5,True
+LRN-1014,Full Stack Web Development,Customer Insights Analyst,119.17,72,0.5,True
+LRN-1014,Full Stack Web Development,Geospatial Data Analyst,114.4,75,0.5,True
+LRN-1014,Full Stack Web Development,Junior Python Developer (Data),122.57,70,0.45,True
+LRN-1014,Full Stack Web Development,Real Estate Data Analyst,119.17,72,0.45,True
+LRN-1014,Full Stack Web Development,Sustainability Data Analyst,117.53,73,0.45,True
+LRN-1014,Full Stack Web Development,Marketing Data Analyst,122.57,70,0.4,True
+LRN-1014,Full Stack Web Development,Social Media Analyst,122.57,70,0.4,True
+LRN-1014,Full Stack Web Development,Quality Assurance Data Analyst,122.57,70,0.35,True
+LRN-1014,Full Stack Web Development,Machine Learning Engineer,90.32,95,1.0,False
+LRN-1014,Full Stack Web Development,Chief Data Officer Apprentice,90.32,95,1.0,False
+LRN-1014,Full Stack Web Development,Algorithmic Trader,88.45,97,1.0,False
+LRN-1014,Full Stack Web Development,Junior Quantitative Analyst,91.28,94,0.98,False
+LRN-1014,Full Stack Web Development,Computer Vision Engineer,89.38,96,0.98,False
+LRN-1014,Full Stack Web Development,Recommendation Systems Engineer,91.28,94,0.96,False
+LRN-1014,Full Stack Web Development,Data Engineer I,95.33,90,0.95,False
+LRN-1014,Full Stack Web Development,Data Scientist I,93.26,92,0.95,False
+LRN-1014,Full Stack Web Development,NLP Engineer,92.26,93,0.95,False
+LRN-1014,Full Stack Web Development,Credit Risk Modeler,93.26,92,0.94,False
+LRN-1014,Full Stack Web Development,Cybersecurity Data Analyst,95.33,90,0.92,False
+LRN-1014,Full Stack Web Development,Fraud Detection Analyst,94.29,91,0.92,False
+LRN-1014,Full Stack Web Development,Data Science Consultant,96.4,89,0.9,False
+LRN-1014,Full Stack Web Development,IoT Data Analyst,96.4,89,0.9,False
+LRN-1014,Full Stack Web Development,Bioinformatics Analyst,93.26,92,0.9,False
+LRN-1014,Full Stack Web Development,Behavioral Data Scientist,94.29,91,0.89,False
+LRN-1014,Full Stack Web Development,Financial Data Analyst,97.5,88,0.88,False
+LRN-1014,Full Stack Web Development,AgriTech Data Scientist,99.77,86,0.85,False
+LRN-1014,Full Stack Web Development,Product Analyst,97.5,88,0.85,False
+LRN-1014,Full Stack Web Development,AI Research Assistant,90.32,95,0.85,False
+LRN-1015,AI & Machine Learning,Junior Quantitative Analyst,100.21,94,0.98,True
+LRN-1015,AI & Machine Learning,Recommendation Systems Engineer,100.21,94,0.96,True
+LRN-1015,AI & Machine Learning,Data Engineer I,104.67,90,0.95,True
+LRN-1015,AI & Machine Learning,Data Scientist I,102.39,92,0.95,True
+LRN-1015,AI & Machine Learning,NLP Engineer,101.29,93,0.95,True
+LRN-1015,AI & Machine Learning,Credit Risk Modeler,102.39,92,0.94,True
+LRN-1015,AI & Machine Learning,Cybersecurity Data Analyst,104.67,90,0.92,True
+LRN-1015,AI & Machine Learning,Fraud Detection Analyst,103.52,91,0.92,True
+LRN-1015,AI & Machine Learning,Junior Data Analyst,110.82,85,0.9,True
+LRN-1015,AI & Machine Learning,Data Science Consultant,105.84,89,0.9,True
+LRN-1015,AI & Machine Learning,IoT Data Analyst,105.84,89,0.9,True
+LRN-1015,AI & Machine Learning,Bioinformatics Analyst,102.39,92,0.9,True
+LRN-1015,AI & Machine Learning,Behavioral Data Scientist,103.52,91,0.89,True
+LRN-1015,AI & Machine Learning,Financial Data Analyst,107.05,88,0.88,True
+LRN-1015,AI & Machine Learning,AgriTech Data Scientist,109.53,86,0.85,True
+LRN-1015,AI & Machine Learning,Product Analyst,107.05,88,0.85,True
+LRN-1015,AI & Machine Learning,Clinical Data Analyst,112.14,84,0.82,True
+LRN-1015,AI & Machine Learning,Healthcare Data Analyst,114.88,82,0.8,True
+LRN-1015,AI & Machine Learning,EdTech Analytics Manager,112.14,84,0.8,True
+LRN-1015,AI & Machine Learning,Energy Trading Analyst,113.49,83,0.78,True
+LRN-1015,AI & Machine Learning,Pricing Analyst,116.3,81,0.76,True
+LRN-1015,AI & Machine Learning,Analytics Engineer,117.75,80,0.75,True
+LRN-1015,AI & Machine Learning,Game Data Analyst,114.88,82,0.75,True
+LRN-1015,AI & Machine Learning,Junior Big Data Developer,116.3,81,0.74,True
+LRN-1015,AI & Machine Learning,Junior Data Engineer,119.24,79,0.72,True
+LRN-1015,AI & Machine Learning,BI Developer,120.77,78,0.7,True
+LRN-1015,AI & Machine Learning,Inventory Planning Analyst,119.24,79,0.7,True
+LRN-1015,AI & Machine Learning,Risk Analyst,117.75,80,0.7,True
+LRN-1015,AI & Machine Learning,Data Governance Analyst,117.75,80,0.7,True
+LRN-1015,AI & Machine Learning,Revenue Assurance Analyst,117.75,80,0.7,True
+LRN-1015,AI & Machine Learning,Supply Chain Analyst,120.77,78,0.68,True
+LRN-1015,AI & Machine Learning,Operations Data Analyst,125.6,75,0.65,True
+LRN-1015,AI & Machine Learning,Sales Operations Analyst,122.34,77,0.65,True
+LRN-1015,AI & Machine Learning,HR Analytics Specialist,123.95,76,0.6,True
+LRN-1015,AI & Machine Learning,Sports Analytics Specialist,127.3,74,0.55,True
+LRN-1015,AI & Machine Learning,Public Policy Data Analyst,125.6,75,0.55,True
+LRN-1015,AI & Machine Learning,Market Research Analyst,132.68,71,0.5,True
+LRN-1015,AI & Machine Learning,Customer Insights Analyst,130.83,72,0.5,True
+LRN-1015,AI & Machine Learning,Geospatial Data Analyst,125.6,75,0.5,True
+LRN-1015,AI & Machine Learning,Junior Python Developer (Data),134.57,70,0.45,True
+LRN-1015,AI & Machine Learning,Real Estate Data Analyst,130.83,72,0.45,True
+LRN-1015,AI & Machine Learning,Sustainability Data Analyst,129.04,73,0.45,True
+LRN-1015,AI & Machine Learning,Marketing Data Analyst,134.57,70,0.4,True
+LRN-1015,AI & Machine Learning,Social Media Analyst,134.57,70,0.4,True
+LRN-1015,AI & Machine Learning,Quality Assurance Data Analyst,134.57,70,0.35,True
+LRN-1015,AI & Machine Learning,Machine Learning Engineer,99.16,95,1.0,False
+LRN-1015,AI & Machine Learning,Chief Data Officer Apprentice,99.16,95,1.0,False
+LRN-1015,AI & Machine Learning,Algorithmic Trader,97.11,97,1.0,False
+LRN-1015,AI & Machine Learning,Computer Vision Engineer,98.12,96,0.98,False
+LRN-1015,AI & Machine Learning,AI Research Assistant,99.16,95,0.85,False
+LRN-1016,Advanced Data Analysis,BI Developer,101.09,78,0.7,True
+LRN-1016,Advanced Data Analysis,Supply Chain Analyst,101.09,78,0.68,True
+LRN-1016,Advanced Data Analysis,Operations Data Analyst,105.13,75,0.65,True
+LRN-1016,Advanced Data Analysis,Sales Operations Analyst,102.4,77,0.65,True
+LRN-1016,Advanced Data Analysis,HR Analytics Specialist,103.75,76,0.6,True
+LRN-1016,Advanced Data Analysis,Sports Analytics Specialist,106.55,74,0.55,True
+LRN-1016,Advanced Data Analysis,Public Policy Data Analyst,105.13,75,0.55,True
+LRN-1016,Advanced Data Analysis,Market Research Analyst,111.06,71,0.5,True
+LRN-1016,Advanced Data Analysis,Customer Insights Analyst,109.51,72,0.5,True
+LRN-1016,Advanced Data Analysis,Geospatial Data Analyst,105.13,75,0.5,True
+LRN-1016,Advanced Data Analysis,Junior Python Developer (Data),112.64,70,0.45,True
+LRN-1016,Advanced Data Analysis,Real Estate Data Analyst,109.51,72,0.45,True
+LRN-1016,Advanced Data Analysis,Sustainability Data Analyst,108.01,73,0.45,True
+LRN-1016,Advanced Data Analysis,Marketing Data Analyst,112.64,70,0.4,True
+LRN-1016,Advanced Data Analysis,Social Media Analyst,112.64,70,0.4,True
+LRN-1016,Advanced Data Analysis,Quality Assurance Data Analyst,112.64,70,0.35,True
+LRN-1016,Advanced Data Analysis,Machine Learning Engineer,83.0,95,1.0,False
+LRN-1016,Advanced Data Analysis,Chief Data Officer Apprentice,83.0,95,1.0,False
+LRN-1016,Advanced Data Analysis,Algorithmic Trader,81.29,97,1.0,False
+LRN-1016,Advanced Data Analysis,Junior Quantitative Analyst,83.88,94,0.98,False
+LRN-1016,Advanced Data Analysis,Computer Vision Engineer,82.14,96,0.98,False
+LRN-1016,Advanced Data Analysis,Recommendation Systems Engineer,83.88,94,0.96,False
+LRN-1016,Advanced Data Analysis,Data Engineer I,87.61,90,0.95,False
+LRN-1016,Advanced Data Analysis,Data Scientist I,85.71,92,0.95,False
+LRN-1016,Advanced Data Analysis,NLP Engineer,84.78,93,0.95,False
+LRN-1016,Advanced Data Analysis,Credit Risk Modeler,85.71,92,0.94,False
+LRN-1016,Advanced Data Analysis,Cybersecurity Data Analyst,87.61,90,0.92,False
+LRN-1016,Advanced Data Analysis,Fraud Detection Analyst,86.65,91,0.92,False
+LRN-1016,Advanced Data Analysis,Junior Data Analyst,92.76,85,0.9,False
+LRN-1016,Advanced Data Analysis,Data Science Consultant,88.6,89,0.9,False
+LRN-1016,Advanced Data Analysis,IoT Data Analyst,88.6,89,0.9,False
+LRN-1016,Advanced Data Analysis,Bioinformatics Analyst,85.71,92,0.9,False
+LRN-1016,Advanced Data Analysis,Behavioral Data Scientist,86.65,91,0.89,False
+LRN-1016,Advanced Data Analysis,Financial Data Analyst,89.6,88,0.88,False
+LRN-1016,Advanced Data Analysis,AgriTech Data Scientist,91.69,86,0.85,False
+LRN-1016,Advanced Data Analysis,Product Analyst,89.6,88,0.85,False
+LRN-1016,Advanced Data Analysis,AI Research Assistant,83.0,95,0.85,False
+LRN-1016,Advanced Data Analysis,Clinical Data Analyst,93.87,84,0.82,False
+LRN-1016,Advanced Data Analysis,Healthcare Data Analyst,96.16,82,0.8,False
+LRN-1016,Advanced Data Analysis,EdTech Analytics Manager,93.87,84,0.8,False
+LRN-1016,Advanced Data Analysis,Energy Trading Analyst,95.0,83,0.78,False
+LRN-1016,Advanced Data Analysis,Pricing Analyst,97.35,81,0.76,False
+LRN-1016,Advanced Data Analysis,Analytics Engineer,98.56,80,0.75,False
+LRN-1016,Advanced Data Analysis,Game Data Analyst,96.16,82,0.75,False
+LRN-1016,Advanced Data Analysis,Junior Big Data Developer,97.35,81,0.74,False
+LRN-1016,Advanced Data Analysis,Junior Data Engineer,99.81,79,0.72,False
+LRN-1016,Advanced Data Analysis,Inventory Planning Analyst,99.81,79,0.7,False
+LRN-1016,Advanced Data Analysis,Risk Analyst,98.56,80,0.7,False
+LRN-1016,Advanced Data Analysis,Data Governance Analyst,98.56,80,0.7,False
+LRN-1016,Advanced Data Analysis,Revenue Assurance Analyst,98.56,80,0.7,False
+LRN-1017,Advanced Data Analysis,Data Engineer I,102.0,90,0.95,True
+LRN-1017,Advanced Data Analysis,Cybersecurity Data Analyst,102.0,90,0.92,True
+LRN-1017,Advanced Data Analysis,Fraud Detection Analyst,100.88,91,0.92,True
+LRN-1017,Advanced Data Analysis,Junior Data Analyst,108.0,85,0.9,True
+LRN-1017,Advanced Data Analysis,Data Science Consultant,103.15,89,0.9,True
+LRN-1017,Advanced Data Analysis,IoT Data Analyst,103.15,89,0.9,True
+LRN-1017,Advanced Data Analysis,Behavioral Data Scientist,100.88,91,0.89,True
+LRN-1017,Advanced Data Analysis,Financial Data Analyst,104.32,88,0.88,True
+LRN-1017,Advanced Data Analysis,AgriTech Data Scientist,106.74,86,0.85,True
+LRN-1017,Advanced Data Analysis,Product Analyst,104.32,88,0.85,True
+LRN-1017,Advanced Data Analysis,Clinical Data Analyst,109.29,84,0.82,True
+LRN-1017,Advanced Data Analysis,Healthcare Data Analyst,111.95,82,0.8,True
+LRN-1017,Advanced Data Analysis,EdTech Analytics Manager,109.29,84,0.8,True
+LRN-1017,Advanced Data Analysis,Energy Trading Analyst,110.6,83,0.78,True
+LRN-1017,Advanced Data Analysis,Pricing Analyst,113.33,81,0.76,True
+LRN-1017,Advanced Data Analysis,Analytics Engineer,114.75,80,0.75,True
+LRN-1017,Advanced Data Analysis,Game Data Analyst,111.95,82,0.75,True
+LRN-1017,Advanced Data Analysis,Junior Big Data Developer,113.33,81,0.74,True
+LRN-1017,Advanced Data Analysis,Junior Data Engineer,116.2,79,0.72,True
+LRN-1017,Advanced Data Analysis,BI Developer,117.69,78,0.7,True
+LRN-1017,Advanced Data Analysis,Inventory Planning Analyst,116.2,79,0.7,True
+LRN-1017,Advanced Data Analysis,Risk Analyst,114.75,80,0.7,True
+LRN-1017,Advanced Data Analysis,Data Governance Analyst,114.75,80,0.7,True
+LRN-1017,Advanced Data Analysis,Revenue Assurance Analyst,114.75,80,0.7,True
+LRN-1017,Advanced Data Analysis,Supply Chain Analyst,117.69,78,0.68,True
+LRN-1017,Advanced Data Analysis,Operations Data Analyst,122.4,75,0.65,True
+LRN-1017,Advanced Data Analysis,Sales Operations Analyst,119.22,77,0.65,True
+LRN-1017,Advanced Data Analysis,HR Analytics Specialist,120.79,76,0.6,True
+LRN-1017,Advanced Data Analysis,Sports Analytics Specialist,124.05,74,0.55,True
+LRN-1017,Advanced Data Analysis,Public Policy Data Analyst,122.4,75,0.55,True
+LRN-1017,Advanced Data Analysis,Market Research Analyst,129.3,71,0.5,True
+LRN-1017,Advanced Data Analysis,Customer Insights Analyst,127.5,72,0.5,True
+LRN-1017,Advanced Data Analysis,Geospatial Data Analyst,122.4,75,0.5,True
+LRN-1017,Advanced Data Analysis,Junior Python Developer (Data),131.14,70,0.45,True
+LRN-1017,Advanced Data Analysis,Real Estate Data Analyst,127.5,72,0.45,True
+LRN-1017,Advanced Data Analysis,Sustainability Data Analyst,125.75,73,0.45,True
+LRN-1017,Advanced Data Analysis,Marketing Data Analyst,131.14,70,0.4,True
+LRN-1017,Advanced Data Analysis,Social Media Analyst,131.14,70,0.4,True
+LRN-1017,Advanced Data Analysis,Quality Assurance Data Analyst,131.14,70,0.35,True
+LRN-1017,Advanced Data Analysis,Machine Learning Engineer,96.63,95,1.0,False
+LRN-1017,Advanced Data Analysis,Chief Data Officer Apprentice,96.63,95,1.0,False
+LRN-1017,Advanced Data Analysis,Algorithmic Trader,94.64,97,1.0,False
+LRN-1017,Advanced Data Analysis,Junior Quantitative Analyst,97.66,94,0.98,False
+LRN-1017,Advanced Data Analysis,Computer Vision Engineer,95.62,96,0.98,False
+LRN-1017,Advanced Data Analysis,Recommendation Systems Engineer,97.66,94,0.96,False
+LRN-1017,Advanced Data Analysis,Data Scientist I,99.78,92,0.95,False
+LRN-1017,Advanced Data Analysis,NLP Engineer,98.71,93,0.95,False
+LRN-1017,Advanced Data Analysis,Credit Risk Modeler,99.78,92,0.94,False
+LRN-1017,Advanced Data Analysis,Bioinformatics Analyst,99.78,92,0.9,False
+LRN-1017,Advanced Data Analysis,AI Research Assistant,96.63,95,0.85,False
+LRN-1018,Full Stack Web Development,Analytics Engineer,101.06,80,0.75,True
+LRN-1018,Full Stack Web Development,Junior Data Engineer,102.34,79,0.72,True
+LRN-1018,Full Stack Web Development,BI Developer,103.65,78,0.7,True
+LRN-1018,Full Stack Web Development,Inventory Planning Analyst,102.34,79,0.7,True
+LRN-1018,Full Stack Web Development,Risk Analyst,101.06,80,0.7,True
+LRN-1018,Full Stack Web Development,Data Governance Analyst,101.06,80,0.7,True
+LRN-1018,Full Stack Web Development,Revenue Assurance Analyst,101.06,80,0.7,True
+LRN-1018,Full Stack Web Development,Supply Chain Analyst,103.65,78,0.68,True
+LRN-1018,Full Stack Web Development,Operations Data Analyst,107.8,75,0.65,True
+LRN-1018,Full Stack Web Development,Sales Operations Analyst,105.0,77,0.65,True
+LRN-1018,Full Stack Web Development,HR Analytics Specialist,106.38,76,0.6,True
+LRN-1018,Full Stack Web Development,Sports Analytics Specialist,109.26,74,0.55,True
+LRN-1018,Full Stack Web Development,Public Policy Data Analyst,107.8,75,0.55,True
+LRN-1018,Full Stack Web Development,Market Research Analyst,113.87,71,0.5,True
+LRN-1018,Full Stack Web Development,Customer Insights Analyst,112.29,72,0.5,True
+LRN-1018,Full Stack Web Development,Geospatial Data Analyst,107.8,75,0.5,True
+LRN-1018,Full Stack Web Development,Junior Python Developer (Data),115.5,70,0.45,True
+LRN-1018,Full Stack Web Development,Real Estate Data Analyst,112.29,72,0.45,True
+LRN-1018,Full Stack Web Development,Sustainability Data Analyst,110.75,73,0.45,True
+LRN-1018,Full Stack Web Development,Marketing Data Analyst,115.5,70,0.4,True
+LRN-1018,Full Stack Web Development,Social Media Analyst,115.5,70,0.4,True
+LRN-1018,Full Stack Web Development,Quality Assurance Data Analyst,115.5,70,0.35,True
+LRN-1018,Full Stack Web Development,Machine Learning Engineer,85.11,95,1.0,False
+LRN-1018,Full Stack Web Development,Chief Data Officer Apprentice,85.11,95,1.0,False
+LRN-1018,Full Stack Web Development,Algorithmic Trader,83.35,97,1.0,False
+LRN-1018,Full Stack Web Development,Junior Quantitative Analyst,86.01,94,0.98,False
+LRN-1018,Full Stack Web Development,Computer Vision Engineer,84.22,96,0.98,False
+LRN-1018,Full Stack Web Development,Recommendation Systems Engineer,86.01,94,0.96,False
+LRN-1018,Full Stack Web Development,Data Engineer I,89.83,90,0.95,False
+LRN-1018,Full Stack Web Development,Data Scientist I,87.88,92,0.95,False
+LRN-1018,Full Stack Web Development,NLP Engineer,86.94,93,0.95,False
+LRN-1018,Full Stack Web Development,Credit Risk Modeler,87.88,92,0.94,False
+LRN-1018,Full Stack Web Development,Cybersecurity Data Analyst,89.83,90,0.92,False
+LRN-1018,Full Stack Web Development,Fraud Detection Analyst,88.85,91,0.92,False
+LRN-1018,Full Stack Web Development,Junior Data Analyst,95.12,85,0.9,False
+LRN-1018,Full Stack Web Development,Data Science Consultant,90.84,89,0.9,False
+LRN-1018,Full Stack Web Development,IoT Data Analyst,90.84,89,0.9,False
+LRN-1018,Full Stack Web Development,Bioinformatics Analyst,87.88,92,0.9,False
+LRN-1018,Full Stack Web Development,Behavioral Data Scientist,88.85,91,0.89,False
+LRN-1018,Full Stack Web Development,Financial Data Analyst,91.88,88,0.88,False
+LRN-1018,Full Stack Web Development,AgriTech Data Scientist,94.01,86,0.85,False
+LRN-1018,Full Stack Web Development,Product Analyst,91.88,88,0.85,False
+LRN-1018,Full Stack Web Development,AI Research Assistant,85.11,95,0.85,False
+LRN-1018,Full Stack Web Development,Clinical Data Analyst,96.25,84,0.82,False
+LRN-1018,Full Stack Web Development,Healthcare Data Analyst,98.6,82,0.8,False
+LRN-1018,Full Stack Web Development,EdTech Analytics Manager,96.25,84,0.8,False
+LRN-1018,Full Stack Web Development,Energy Trading Analyst,97.41,83,0.78,False
+LRN-1018,Full Stack Web Development,Pricing Analyst,99.81,81,0.76,False
+LRN-1018,Full Stack Web Development,Game Data Analyst,98.6,82,0.75,False
+LRN-1018,Full Stack Web Development,Junior Big Data Developer,99.81,81,0.74,False
+LRN-1019,AI & Machine Learning,Machine Learning Engineer,102.47,95,1.0,True
+LRN-1019,AI & Machine Learning,Chief Data Officer Apprentice,102.47,95,1.0,True
+LRN-1019,AI & Machine Learning,Algorithmic Trader,100.36,97,1.0,True
+LRN-1019,AI & Machine Learning,Junior Quantitative Analyst,103.56,94,0.98,True
+LRN-1019,AI & Machine Learning,Computer Vision Engineer,101.41,96,0.98,True
+LRN-1019,AI & Machine Learning,Recommendation Systems Engineer,103.56,94,0.96,True
+LRN-1019,AI & Machine Learning,Data Engineer I,108.17,90,0.95,True
+LRN-1019,AI & Machine Learning,Data Scientist I,105.82,92,0.95,True
+LRN-1019,AI & Machine Learning,NLP Engineer,104.68,93,0.95,True
+LRN-1019,AI & Machine Learning,Credit Risk Modeler,105.82,92,0.94,True
+LRN-1019,AI & Machine Learning,Cybersecurity Data Analyst,108.17,90,0.92,True
+LRN-1019,AI & Machine Learning,Fraud Detection Analyst,106.98,91,0.92,True
+LRN-1019,AI & Machine Learning,Junior Data Analyst,114.53,85,0.9,True
+LRN-1019,AI & Machine Learning,Data Science Consultant,109.38,89,0.9,True
+LRN-1019,AI & Machine Learning,IoT Data Analyst,109.38,89,0.9,True
+LRN-1019,AI & Machine Learning,Bioinformatics Analyst,105.82,92,0.9,True
+LRN-1019,AI & Machine Learning,Behavioral Data Scientist,106.98,91,0.89,True
+LRN-1019,AI & Machine Learning,Financial Data Analyst,110.62,88,0.88,True
+LRN-1019,AI & Machine Learning,AgriTech Data Scientist,113.2,86,0.85,True
+LRN-1019,AI & Machine Learning,Product Analyst,110.62,88,0.85,True
+LRN-1019,AI & Machine Learning,AI Research Assistant,102.47,95,0.85,True
+LRN-1019,AI & Machine Learning,Clinical Data Analyst,115.89,84,0.82,True
+LRN-1019,AI & Machine Learning,Healthcare Data Analyst,118.72,82,0.8,True
+LRN-1019,AI & Machine Learning,EdTech Analytics Manager,115.89,84,0.8,True
+LRN-1019,AI & Machine Learning,Energy Trading Analyst,117.29,83,0.78,True
+LRN-1019,AI & Machine Learning,Pricing Analyst,120.19,81,0.76,True
+LRN-1019,AI & Machine Learning,Analytics Engineer,121.69,80,0.75,True
+LRN-1019,AI & Machine Learning,Game Data Analyst,118.72,82,0.75,True
+LRN-1019,AI & Machine Learning,Junior Big Data Developer,120.19,81,0.74,True
+LRN-1019,AI & Machine Learning,Junior Data Engineer,123.23,79,0.72,True
+LRN-1019,AI & Machine Learning,BI Developer,124.81,78,0.7,True
+LRN-1019,AI & Machine Learning,Inventory Planning Analyst,123.23,79,0.7,True
+LRN-1019,AI & Machine Learning,Risk Analyst,121.69,80,0.7,True
+LRN-1019,AI & Machine Learning,Data Governance Analyst,121.69,80,0.7,True
+LRN-1019,AI & Machine Learning,Revenue Assurance Analyst,121.69,80,0.7,True
+LRN-1019,AI & Machine Learning,Supply Chain Analyst,124.81,78,0.68,True
+LRN-1019,AI & Machine Learning,Operations Data Analyst,129.8,75,0.65,True
+LRN-1019,AI & Machine Learning,Sales Operations Analyst,126.43,77,0.65,True
+LRN-1019,AI & Machine Learning,HR Analytics Specialist,128.09,76,0.6,True
+LRN-1019,AI & Machine Learning,Sports Analytics Specialist,131.55,74,0.55,True
+LRN-1019,AI & Machine Learning,Public Policy Data Analyst,129.8,75,0.55,True
+LRN-1019,AI & Machine Learning,Market Research Analyst,137.11,71,0.5,True
+LRN-1019,AI & Machine Learning,Customer Insights Analyst,135.21,72,0.5,True
+LRN-1019,AI & Machine Learning,Geospatial Data Analyst,129.8,75,0.5,True
+LRN-1019,AI & Machine Learning,Junior Python Developer (Data),139.07,70,0.45,True
+LRN-1019,AI & Machine Learning,Real Estate Data Analyst,135.21,72,0.45,True
+LRN-1019,AI & Machine Learning,Sustainability Data Analyst,133.36,73,0.45,True
+LRN-1019,AI & Machine Learning,Marketing Data Analyst,139.07,70,0.4,True
+LRN-1019,AI & Machine Learning,Social Media Analyst,139.07,70,0.4,True
+LRN-1019,AI & Machine Learning,Quality Assurance Data Analyst,139.07,70,0.35,True
+LRN-1020,Advanced Data Analysis,Market Research Analyst,103.59,71,0.5,True
+LRN-1020,Advanced Data Analysis,Customer Insights Analyst,102.15,72,0.5,True
+LRN-1020,Advanced Data Analysis,Junior Python Developer (Data),105.07,70,0.45,True
+LRN-1020,Advanced Data Analysis,Real Estate Data Analyst,102.15,72,0.45,True
+LRN-1020,Advanced Data Analysis,Sustainability Data Analyst,100.75,73,0.45,True
+LRN-1020,Advanced Data Analysis,Marketing Data Analyst,105.07,70,0.4,True
+LRN-1020,Advanced Data Analysis,Social Media Analyst,105.07,70,0.4,True
+LRN-1020,Advanced Data Analysis,Quality Assurance Data Analyst,105.07,70,0.35,True
+LRN-1020,Advanced Data Analysis,Machine Learning Engineer,77.42,95,1.0,False
+LRN-1020,Advanced Data Analysis,Chief Data Officer Apprentice,77.42,95,1.0,False
+LRN-1020,Advanced Data Analysis,Algorithmic Trader,75.82,97,1.0,False
+LRN-1020,Advanced Data Analysis,Junior Quantitative Analyst,78.24,94,0.98,False
+LRN-1020,Advanced Data Analysis,Computer Vision Engineer,76.61,96,0.98,False
+LRN-1020,Advanced Data Analysis,Recommendation Systems Engineer,78.24,94,0.96,False
+LRN-1020,Advanced Data Analysis,Data Engineer I,81.72,90,0.95,False
+LRN-1020,Advanced Data Analysis,Data Scientist I,79.95,92,0.95,False
+LRN-1020,Advanced Data Analysis,NLP Engineer,79.09,93,0.95,False
+LRN-1020,Advanced Data Analysis,Credit Risk Modeler,79.95,92,0.94,False
+LRN-1020,Advanced Data Analysis,Cybersecurity Data Analyst,81.72,90,0.92,False
+LRN-1020,Advanced Data Analysis,Fraud Detection Analyst,80.82,91,0.92,False
+LRN-1020,Advanced Data Analysis,Junior Data Analyst,86.53,85,0.9,False
+LRN-1020,Advanced Data Analysis,Data Science Consultant,82.64,89,0.9,False
+LRN-1020,Advanced Data Analysis,IoT Data Analyst,82.64,89,0.9,False
+LRN-1020,Advanced Data Analysis,Bioinformatics Analyst,79.95,92,0.9,False
+LRN-1020,Advanced Data Analysis,Behavioral Data Scientist,80.82,91,0.89,False
+LRN-1020,Advanced Data Analysis,Financial Data Analyst,83.58,88,0.88,False
+LRN-1020,Advanced Data Analysis,AgriTech Data Scientist,85.52,86,0.85,False
+LRN-1020,Advanced Data Analysis,Product Analyst,83.58,88,0.85,False
+LRN-1020,Advanced Data Analysis,AI Research Assistant,77.42,95,0.85,False
+LRN-1020,Advanced Data Analysis,Clinical Data Analyst,87.56,84,0.82,False
+LRN-1020,Advanced Data Analysis,Healthcare Data Analyst,89.7,82,0.8,False
+LRN-1020,Advanced Data Analysis,EdTech Analytics Manager,87.56,84,0.8,False
+LRN-1020,Advanced Data Analysis,Energy Trading Analyst,88.61,83,0.78,False
+LRN-1020,Advanced Data Analysis,Pricing Analyst,90.8,81,0.76,False
+LRN-1020,Advanced Data Analysis,Analytics Engineer,91.94,80,0.75,False
+LRN-1020,Advanced Data Analysis,Game Data Analyst,89.7,82,0.75,False
+LRN-1020,Advanced Data Analysis,Junior Big Data Developer,90.8,81,0.74,False
+LRN-1020,Advanced Data Analysis,Junior Data Engineer,93.1,79,0.72,False
+LRN-1020,Advanced Data Analysis,BI Developer,94.29,78,0.7,False
+LRN-1020,Advanced Data Analysis,Inventory Planning Analyst,93.1,79,0.7,False
+LRN-1020,Advanced Data Analysis,Risk Analyst,91.94,80,0.7,False
+LRN-1020,Advanced Data Analysis,Data Governance Analyst,91.94,80,0.7,False
+LRN-1020,Advanced Data Analysis,Revenue Assurance Analyst,91.94,80,0.7,False
+LRN-1020,Advanced Data Analysis,Supply Chain Analyst,94.29,78,0.68,False
+LRN-1020,Advanced Data Analysis,Operations Data Analyst,98.07,75,0.65,False
+LRN-1020,Advanced Data Analysis,Sales Operations Analyst,95.52,77,0.65,False
+LRN-1020,Advanced Data Analysis,HR Analytics Specialist,96.78,76,0.6,False
+LRN-1020,Advanced Data Analysis,Sports Analytics Specialist,99.39,74,0.55,False
+LRN-1020,Advanced Data Analysis,Public Policy Data Analyst,98.07,75,0.55,False
+LRN-1020,Advanced Data Analysis,Geospatial Data Analyst,98.07,75,0.5,False
+LRN-1021,Full Stack Web Development,Junior Data Analyst,103.35,85,0.9,True
+LRN-1021,Full Stack Web Development,AgriTech Data Scientist,102.15,86,0.85,True
+LRN-1021,Full Stack Web Development,Clinical Data Analyst,104.58,84,0.82,True
+LRN-1021,Full Stack Web Development,Healthcare Data Analyst,107.13,82,0.8,True
+LRN-1021,Full Stack Web Development,EdTech Analytics Manager,104.58,84,0.8,True
+LRN-1021,Full Stack Web Development,Energy Trading Analyst,105.84,83,0.78,True
+LRN-1021,Full Stack Web Development,Pricing Analyst,108.46,81,0.76,True
+LRN-1021,Full Stack Web Development,Analytics Engineer,109.81,80,0.75,True
+LRN-1021,Full Stack Web Development,Game Data Analyst,107.13,82,0.75,True
+LRN-1021,Full Stack Web Development,Junior Big Data Developer,108.46,81,0.74,True
+LRN-1021,Full Stack Web Development,Junior Data Engineer,111.2,79,0.72,True
+LRN-1021,Full Stack Web Development,BI Developer,112.63,78,0.7,True
+LRN-1021,Full Stack Web Development,Inventory Planning Analyst,111.2,79,0.7,True
+LRN-1021,Full Stack Web Development,Risk Analyst,109.81,80,0.7,True
+LRN-1021,Full Stack Web Development,Data Governance Analyst,109.81,80,0.7,True
+LRN-1021,Full Stack Web Development,Revenue Assurance Analyst,109.81,80,0.7,True
+LRN-1021,Full Stack Web Development,Supply Chain Analyst,112.63,78,0.68,True
+LRN-1021,Full Stack Web Development,Operations Data Analyst,117.13,75,0.65,True
+LRN-1021,Full Stack Web Development,Sales Operations Analyst,114.09,77,0.65,True
+LRN-1021,Full Stack Web Development,HR Analytics Specialist,115.59,76,0.6,True
+LRN-1021,Full Stack Web Development,Sports Analytics Specialist,118.72,74,0.55,True
+LRN-1021,Full Stack Web Development,Public Policy Data Analyst,117.13,75,0.55,True
+LRN-1021,Full Stack Web Development,Market Research Analyst,123.73,71,0.5,True
+LRN-1021,Full Stack Web Development,Customer Insights Analyst,122.01,72,0.5,True
+LRN-1021,Full Stack Web Development,Geospatial Data Analyst,117.13,75,0.5,True
+LRN-1021,Full Stack Web Development,Junior Python Developer (Data),125.5,70,0.45,True
+LRN-1021,Full Stack Web Development,Real Estate Data Analyst,122.01,72,0.45,True
+LRN-1021,Full Stack Web Development,Sustainability Data Analyst,120.34,73,0.45,True
+LRN-1021,Full Stack Web Development,Marketing Data Analyst,125.5,70,0.4,True
+LRN-1021,Full Stack Web Development,Social Media Analyst,125.5,70,0.4,True
+LRN-1021,Full Stack Web Development,Quality Assurance Data Analyst,125.5,70,0.35,True
+LRN-1021,Full Stack Web Development,Machine Learning Engineer,92.47,95,1.0,False
+LRN-1021,Full Stack Web Development,Chief Data Officer Apprentice,92.47,95,1.0,False
+LRN-1021,Full Stack Web Development,Algorithmic Trader,90.57,97,1.0,False
+LRN-1021,Full Stack Web Development,Junior Quantitative Analyst,93.46,94,0.98,False
+LRN-1021,Full Stack Web Development,Computer Vision Engineer,91.51,96,0.98,False
+LRN-1021,Full Stack Web Development,Recommendation Systems Engineer,93.46,94,0.96,False
+LRN-1021,Full Stack Web Development,Data Engineer I,97.61,90,0.95,False
+LRN-1021,Full Stack Web Development,Data Scientist I,95.49,92,0.95,False
+LRN-1021,Full Stack Web Development,NLP Engineer,94.46,93,0.95,False
+LRN-1021,Full Stack Web Development,Credit Risk Modeler,95.49,92,0.94,False
+LRN-1021,Full Stack Web Development,Cybersecurity Data Analyst,97.61,90,0.92,False
+LRN-1021,Full Stack Web Development,Fraud Detection Analyst,96.54,91,0.92,False
+LRN-1021,Full Stack Web Development,Data Science Consultant,98.71,89,0.9,False
+LRN-1021,Full Stack Web Development,IoT Data Analyst,98.71,89,0.9,False
+LRN-1021,Full Stack Web Development,Bioinformatics Analyst,95.49,92,0.9,False
+LRN-1021,Full Stack Web Development,Behavioral Data Scientist,96.54,91,0.89,False
+LRN-1021,Full Stack Web Development,Financial Data Analyst,99.83,88,0.88,False
+LRN-1021,Full Stack Web Development,Product Analyst,99.83,88,0.85,False
+LRN-1021,Full Stack Web Development,AI Research Assistant,92.47,95,0.85,False
+LRN-1022,Advanced Data Analysis,Clinical Data Analyst,100.89,84,0.82,True
+LRN-1022,Advanced Data Analysis,Healthcare Data Analyst,103.35,82,0.8,True
+LRN-1022,Advanced Data Analysis,EdTech Analytics Manager,100.89,84,0.8,True
+LRN-1022,Advanced Data Analysis,Energy Trading Analyst,102.11,83,0.78,True
+LRN-1022,Advanced Data Analysis,Pricing Analyst,104.63,81,0.76,True
+LRN-1022,Advanced Data Analysis,Analytics Engineer,105.94,80,0.75,True
+LRN-1022,Advanced Data Analysis,Game Data Analyst,103.35,82,0.75,True
+LRN-1022,Advanced Data Analysis,Junior Big Data Developer,104.63,81,0.74,True
+LRN-1022,Advanced Data Analysis,Junior Data Engineer,107.28,79,0.72,True
+LRN-1022,Advanced Data Analysis,BI Developer,108.65,78,0.7,True
+LRN-1022,Advanced Data Analysis,Inventory Planning Analyst,107.28,79,0.7,True
+LRN-1022,Advanced Data Analysis,Risk Analyst,105.94,80,0.7,True
+LRN-1022,Advanced Data Analysis,Data Governance Analyst,105.94,80,0.7,True
+LRN-1022,Advanced Data Analysis,Revenue Assurance Analyst,105.94,80,0.7,True
+LRN-1022,Advanced Data Analysis,Supply Chain Analyst,108.65,78,0.68,True
+LRN-1022,Advanced Data Analysis,Operations Data Analyst,113.0,75,0.65,True
+LRN-1022,Advanced Data Analysis,Sales Operations Analyst,110.06,77,0.65,True
+LRN-1022,Advanced Data Analysis,HR Analytics Specialist,111.51,76,0.6,True
+LRN-1022,Advanced Data Analysis,Sports Analytics Specialist,114.53,74,0.55,True
+LRN-1022,Advanced Data Analysis,Public Policy Data Analyst,113.0,75,0.55,True
+LRN-1022,Advanced Data Analysis,Market Research Analyst,119.37,71,0.5,True
+LRN-1022,Advanced Data Analysis,Customer Insights Analyst,117.71,72,0.5,True
+LRN-1022,Advanced Data Analysis,Geospatial Data Analyst,113.0,75,0.5,True
+LRN-1022,Advanced Data Analysis,Junior Python Developer (Data),121.07,70,0.45,True
+LRN-1022,Advanced Data Analysis,Real Estate Data Analyst,117.71,72,0.45,True
+LRN-1022,Advanced Data Analysis,Sustainability Data Analyst,116.1,73,0.45,True
+LRN-1022,Advanced Data Analysis,Marketing Data Analyst,121.07,70,0.4,True
+LRN-1022,Advanced Data Analysis,Social Media Analyst,121.07,70,0.4,True
+LRN-1022,Advanced Data Analysis,Quality Assurance Data Analyst,121.07,70,0.35,True
+LRN-1022,Advanced Data Analysis,Machine Learning Engineer,89.21,95,1.0,False
+LRN-1022,Advanced Data Analysis,Chief Data Officer Apprentice,89.21,95,1.0,False
+LRN-1022,Advanced Data Analysis,Algorithmic Trader,87.37,97,1.0,False
+LRN-1022,Advanced Data Analysis,Junior Quantitative Analyst,90.16,94,0.98,False
+LRN-1022,Advanced Data Analysis,Computer Vision Engineer,88.28,96,0.98,False
+LRN-1022,Advanced Data Analysis,Recommendation Systems Engineer,90.16,94,0.96,False
+LRN-1022,Advanced Data Analysis,Data Engineer I,94.17,90,0.95,False
+LRN-1022,Advanced Data Analysis,Data Scientist I,92.12,92,0.95,False
+LRN-1022,Advanced Data Analysis,NLP Engineer,91.13,93,0.95,False
+LRN-1022,Advanced Data Analysis,Credit Risk Modeler,92.12,92,0.94,False
+LRN-1022,Advanced Data Analysis,Cybersecurity Data Analyst,94.17,90,0.92,False
+LRN-1022,Advanced Data Analysis,Fraud Detection Analyst,93.13,91,0.92,False
+LRN-1022,Advanced Data Analysis,Junior Data Analyst,99.71,85,0.9,False
+LRN-1022,Advanced Data Analysis,Data Science Consultant,95.22,89,0.9,False
+LRN-1022,Advanced Data Analysis,IoT Data Analyst,95.22,89,0.9,False
+LRN-1022,Advanced Data Analysis,Bioinformatics Analyst,92.12,92,0.9,False
+LRN-1022,Advanced Data Analysis,Behavioral Data Scientist,93.13,91,0.89,False
+LRN-1022,Advanced Data Analysis,Financial Data Analyst,96.31,88,0.88,False
+LRN-1022,Advanced Data Analysis,AgriTech Data Scientist,98.55,86,0.85,False
+LRN-1022,Advanced Data Analysis,Product Analyst,96.31,88,0.85,False
+LRN-1022,Advanced Data Analysis,AI Research Assistant,89.21,95,0.85,False
+LRN-1023,AI & Machine Learning,Junior Data Engineer,100.7,79,0.72,True
+LRN-1023,AI & Machine Learning,BI Developer,101.99,78,0.7,True
+LRN-1023,AI & Machine Learning,Inventory Planning Analyst,100.7,79,0.7,True
+LRN-1023,AI & Machine Learning,Supply Chain Analyst,101.99,78,0.68,True
+LRN-1023,AI & Machine Learning,Operations Data Analyst,106.07,75,0.65,True
+LRN-1023,AI & Machine Learning,Sales Operations Analyst,103.31,77,0.65,True
+LRN-1023,AI & Machine Learning,HR Analytics Specialist,104.67,76,0.6,True
+LRN-1023,AI & Machine Learning,Sports Analytics Specialist,107.5,74,0.55,True
+LRN-1023,AI & Machine Learning,Public Policy Data Analyst,106.07,75,0.55,True
+LRN-1023,AI & Machine Learning,Market Research Analyst,112.04,71,0.5,True
+LRN-1023,AI & Machine Learning,Customer Insights Analyst,110.49,72,0.5,True
+LRN-1023,AI & Machine Learning,Geospatial Data Analyst,106.07,75,0.5,True
+LRN-1023,AI & Machine Learning,Junior Python Developer (Data),113.64,70,0.45,True
+LRN-1023,AI & Machine Learning,Real Estate Data Analyst,110.49,72,0.45,True
+LRN-1023,AI & Machine Learning,Sustainability Data Analyst,108.97,73,0.45,True
+LRN-1023,AI & Machine Learning,Marketing Data Analyst,113.64,70,0.4,True
+LRN-1023,AI & Machine Learning,Social Media Analyst,113.64,70,0.4,True
+LRN-1023,AI & Machine Learning,Quality Assurance Data Analyst,113.64,70,0.35,True
+LRN-1023,AI & Machine Learning,Machine Learning Engineer,83.74,95,1.0,False
+LRN-1023,AI & Machine Learning,Chief Data Officer Apprentice,83.74,95,1.0,False
+LRN-1023,AI & Machine Learning,Algorithmic Trader,82.01,97,1.0,False
+LRN-1023,AI & Machine Learning,Junior Quantitative Analyst,84.63,94,0.98,False
+LRN-1023,AI & Machine Learning,Computer Vision Engineer,82.86,96,0.98,False
+LRN-1023,AI & Machine Learning,Recommendation Systems Engineer,84.63,94,0.96,False
+LRN-1023,AI & Machine Learning,Data Engineer I,88.39,90,0.95,False
+LRN-1023,AI & Machine Learning,Data Scientist I,86.47,92,0.95,False
+LRN-1023,AI & Machine Learning,NLP Engineer,85.54,93,0.95,False
+LRN-1023,AI & Machine Learning,Credit Risk Modeler,86.47,92,0.94,False
+LRN-1023,AI & Machine Learning,Cybersecurity Data Analyst,88.39,90,0.92,False
+LRN-1023,AI & Machine Learning,Fraud Detection Analyst,87.42,91,0.92,False
+LRN-1023,AI & Machine Learning,Junior Data Analyst,93.59,85,0.9,False
+LRN-1023,AI & Machine Learning,Data Science Consultant,89.38,89,0.9,False
+LRN-1023,AI & Machine Learning,IoT Data Analyst,89.38,89,0.9,False
+LRN-1023,AI & Machine Learning,Bioinformatics Analyst,86.47,92,0.9,False
+LRN-1023,AI & Machine Learning,Behavioral Data Scientist,87.42,91,0.89,False
+LRN-1023,AI & Machine Learning,Financial Data Analyst,90.4,88,0.88,False
+LRN-1023,AI & Machine Learning,AgriTech Data Scientist,92.5,86,0.85,False
+LRN-1023,AI & Machine Learning,Product Analyst,90.4,88,0.85,False
+LRN-1023,AI & Machine Learning,AI Research Assistant,83.74,95,0.85,False
+LRN-1023,AI & Machine Learning,Clinical Data Analyst,94.7,84,0.82,False
+LRN-1023,AI & Machine Learning,Healthcare Data Analyst,97.01,82,0.8,False
+LRN-1023,AI & Machine Learning,EdTech Analytics Manager,94.7,84,0.8,False
+LRN-1023,AI & Machine Learning,Energy Trading Analyst,95.84,83,0.78,False
+LRN-1023,AI & Machine Learning,Pricing Analyst,98.21,81,0.76,False
+LRN-1023,AI & Machine Learning,Analytics Engineer,99.44,80,0.75,False
+LRN-1023,AI & Machine Learning,Game Data Analyst,97.01,82,0.75,False
+LRN-1023,AI & Machine Learning,Junior Big Data Developer,98.21,81,0.74,False
+LRN-1023,AI & Machine Learning,Risk Analyst,99.44,80,0.7,False
+LRN-1023,AI & Machine Learning,Data Governance Analyst,99.44,80,0.7,False
+LRN-1023,AI & Machine Learning,Revenue Assurance Analyst,99.44,80,0.7,False
+LRN-1024,Advanced Data Analysis,Data Engineer I,101.22,90,0.95,True
+LRN-1024,Advanced Data Analysis,Cybersecurity Data Analyst,101.22,90,0.92,True
+LRN-1024,Advanced Data Analysis,Fraud Detection Analyst,100.11,91,0.92,True
+LRN-1024,Advanced Data Analysis,Junior Data Analyst,107.18,85,0.9,True
+LRN-1024,Advanced Data Analysis,Data Science Consultant,102.36,89,0.9,True
+LRN-1024,Advanced Data Analysis,IoT Data Analyst,102.36,89,0.9,True
+LRN-1024,Advanced Data Analysis,Behavioral Data Scientist,100.11,91,0.89,True
+LRN-1024,Advanced Data Analysis,Financial Data Analyst,103.52,88,0.88,True
+LRN-1024,Advanced Data Analysis,AgriTech Data Scientist,105.93,86,0.85,True
+LRN-1024,Advanced Data Analysis,Product Analyst,103.52,88,0.85,True
+LRN-1024,Advanced Data Analysis,Clinical Data Analyst,108.45,84,0.82,True
+LRN-1024,Advanced Data Analysis,Healthcare Data Analyst,111.1,82,0.8,True
+LRN-1024,Advanced Data Analysis,EdTech Analytics Manager,108.45,84,0.8,True
+LRN-1024,Advanced Data Analysis,Energy Trading Analyst,109.76,83,0.78,True
+LRN-1024,Advanced Data Analysis,Pricing Analyst,112.47,81,0.76,True
+LRN-1024,Advanced Data Analysis,Analytics Engineer,113.88,80,0.75,True
+LRN-1024,Advanced Data Analysis,Game Data Analyst,111.1,82,0.75,True
+LRN-1024,Advanced Data Analysis,Junior Big Data Developer,112.47,81,0.74,True
+LRN-1024,Advanced Data Analysis,Junior Data Engineer,115.32,79,0.72,True
+LRN-1024,Advanced Data Analysis,BI Developer,116.79,78,0.7,True
+LRN-1024,Advanced Data Analysis,Inventory Planning Analyst,115.32,79,0.7,True
+LRN-1024,Advanced Data Analysis,Risk Analyst,113.88,80,0.7,True
+LRN-1024,Advanced Data Analysis,Data Governance Analyst,113.88,80,0.7,True
+LRN-1024,Advanced Data Analysis,Revenue Assurance Analyst,113.88,80,0.7,True
+LRN-1024,Advanced Data Analysis,Supply Chain Analyst,116.79,78,0.68,True
+LRN-1024,Advanced Data Analysis,Operations Data Analyst,121.47,75,0.65,True
+LRN-1024,Advanced Data Analysis,Sales Operations Analyst,118.31,77,0.65,True
+LRN-1024,Advanced Data Analysis,HR Analytics Specialist,119.87,76,0.6,True
+LRN-1024,Advanced Data Analysis,Sports Analytics Specialist,123.11,74,0.55,True
+LRN-1024,Advanced Data Analysis,Public Policy Data Analyst,121.47,75,0.55,True
+LRN-1024,Advanced Data Analysis,Market Research Analyst,128.31,71,0.5,True
+LRN-1024,Advanced Data Analysis,Customer Insights Analyst,126.53,72,0.5,True
+LRN-1024,Advanced Data Analysis,Geospatial Data Analyst,121.47,75,0.5,True
+LRN-1024,Advanced Data Analysis,Junior Python Developer (Data),130.14,70,0.45,True
+LRN-1024,Advanced Data Analysis,Real Estate Data Analyst,126.53,72,0.45,True
+LRN-1024,Advanced Data Analysis,Sustainability Data Analyst,124.79,73,0.45,True
+LRN-1024,Advanced Data Analysis,Marketing Data Analyst,130.14,70,0.4,True
+LRN-1024,Advanced Data Analysis,Social Media Analyst,130.14,70,0.4,True
+LRN-1024,Advanced Data Analysis,Quality Assurance Data Analyst,130.14,70,0.35,True
+LRN-1024,Advanced Data Analysis,Machine Learning Engineer,95.89,95,1.0,False
+LRN-1024,Advanced Data Analysis,Chief Data Officer Apprentice,95.89,95,1.0,False
+LRN-1024,Advanced Data Analysis,Algorithmic Trader,93.92,97,1.0,False
+LRN-1024,Advanced Data Analysis,Junior Quantitative Analyst,96.91,94,0.98,False
+LRN-1024,Advanced Data Analysis,Computer Vision Engineer,94.9,96,0.98,False
+LRN-1024,Advanced Data Analysis,Recommendation Systems Engineer,96.91,94,0.96,False
+LRN-1024,Advanced Data Analysis,Data Scientist I,99.02,92,0.95,False
+LRN-1024,Advanced Data Analysis,NLP Engineer,97.96,93,0.95,False
+LRN-1024,Advanced Data Analysis,Credit Risk Modeler,99.02,92,0.94,False
+LRN-1024,Advanced Data Analysis,Bioinformatics Analyst,99.02,92,0.9,False
+LRN-1024,Advanced Data Analysis,AI Research Assistant,95.89,95,0.85,False
