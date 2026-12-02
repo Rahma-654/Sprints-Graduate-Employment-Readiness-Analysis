@@ -1,5 +1,5 @@
-demographic_group,Learner_Count,Median_Mastery,Average_Engagement
-Group_A,8,91.4,79.75
-Group_B,6,85.05,80.83
-Group_C,6,72.1,61.17
-Group_D,4,85.5,81.25
+demographic_group,Learner_Count,Median_Mastery,Median_Engagement,Median_Capstone,Average_Mastery,Average_Engagement,Average_Capstone
+Group_A,8,91.4,88.5,92.5,87.8,79.75,91.25
+Group_B,6,85.05,82.0,85.5,83.35,80.83,84.17
+Group_C,6,72.1,68.5,88.0,75.4,61.17,81.5
+Group_D,4,85.5,81.0,86.5,85.6,81.25,86.75
